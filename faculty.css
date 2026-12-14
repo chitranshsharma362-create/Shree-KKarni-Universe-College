@@ -38,7 +38,7 @@ html {
             rgba(29, 22, 128, 0.301),
             rgba(181, 18, 23, 0.281)
         ),
-        url("images/staff.png");
+        url("images/staff1.png");
     background-size: cover;
     background-position: center;
 }
@@ -217,7 +217,6 @@ html {
 
 .faculty-section {
     padding: 15px 0 95px;
-    background: #fff;
 }
 
 .section-heading {
@@ -320,7 +319,6 @@ html {
     align-items: stretch;
 }
 
-
 .faculty-card {
     background: var(--white);
     border-radius: 12px;
@@ -335,9 +333,6 @@ html {
     box-shadow: var(--shadow);
     border-color: #e7b7b9;
 }
-
-
-/* FACULTY IMAGE */
 
 .faculty-card-image {
     height: 270px;
@@ -359,9 +354,6 @@ html {
     transform: scale(1.06);
 }
 
-
-/* DEPARTMENT BADGE */
-
 .faculty-department {
     position: absolute;
     left: 15px;
@@ -375,9 +367,6 @@ html {
     font-weight: 800;
     letter-spacing: .5px;
 }
-
-
-/* FACULTY CONTENT */
 
 .faculty-card-body {
     padding: 25px 22px;
@@ -402,9 +391,6 @@ html {
     letter-spacing: .5px;
     margin-bottom: 16px;
 }
-
-
-/* SUBJECT, QUALIFICATION, EXPERIENCE */
 
 .faculty-info {
     display: flex;
@@ -497,154 +483,124 @@ html {
 }
 
 @media (max-width: 1100px) {
-
     .faculty-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 22px;
     }
-
     .faculty-intro {
         align-items: flex-start;
         flex-direction: column;
     }
-
     .intro-highlight {
         width: 100%;
     }
-
 }
 
 @media (max-width: 600px) {
-
     .faculty-hero {
         min-height: 320px;
     }
-
     .faculty-hero-content {
         padding: 55px 0;
     }
-
     .faculty-hero h1 {
         font-size: 35px;
     }
-
     .faculty-hero-content > p {
         font-size: 13px;
         line-height: 1.8;
     }
-
     .hero-circle-one {
         right: -180px;
     }
-
     .hero-circle-two {
         right: -80px;
     }
-
     .faculty-intro {
         padding: 55px 0 50px;
         gap: 25px;
     }
-
     .intro-text h2,
     .section-heading h2 {
         font-size: 29px;
     }
-
     .intro-text p {
         font-size: 13px;
     }
-
     .intro-highlight {
         min-width: 0;
         padding: 18px;
     }
-
     .faculty-section {
         padding-bottom: 65px;
     }
-
     .section-heading {
         align-items: flex-start;
         flex-direction: column;
         margin-bottom: 25px;
     }
-
     .faculty-controls {
         flex-direction: column;
         gap: 12px;
         margin-bottom: 28px;
     }
-
-    .search-box,
+    .search-box {
+        display: none !important;
+    }
     .filter-box {
+        display: flex;
         width: 100%;
         height: 52px;
     }
-
     .faculty-grid {
         grid-template-columns: 1fr;
         gap: 22px;
     }
-
     .faculty-card-image {
         height: 330px;
     }
-
     .faculty-card-body {
         padding: 25px 22px;
     }
-
     .faculty-message {
         padding: 35px 5%;
     }
-
     .message-content {
         align-items: flex-start;
         gap: 16px;
     }
-
     .message-icon {
         width: 49px;
         height: 49px;
         font-size: 20px;
         border-radius: 11px;
     }
-
     .message-content h2 {
         font-size: 20px;
         line-height: 1.4;
     }
-
     .message-content p {
         font-size: 12px;
     }
-
 }
 
 @media (max-width: 380px) {
-
     .faculty-hero h1 {
         font-size: 30px;
     }
-
     .faculty-card-image {
         height: 235px;
     }
-
     .faculty-card-body h3 {
         font-size: 17px;
     }
-
     .faculty-count {
         padding: 11px 15px;
         font-size: 11px;
     }
-
 }
 
 @media (prefers-reduced-motion: reduce) {
-
     .faculty-hero *,
     .faculty-card,
     .faculty-card-image img,
@@ -653,5 +609,4 @@ html {
         animation: none !important;
         transition: none !important;
     }
-
 }
