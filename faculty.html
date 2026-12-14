@@ -4,481 +4,313 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Faculty Members & Staff | Shree KKarni Universe College</title>
-
     <link rel="stylesheet" href="components/head-foot.css">
     <link rel="stylesheet" href="faculty.css">
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-
     <div id="header"></div>
-
     <main>
-
-        <!-- HERO SECTION -->
         <section class="faculty-hero">
-
             <div class="faculty-hero-overlay"></div>
-
             <div class="faculty-hero-content">
-
                 <span class="hero-tag">OUR ACADEMIC TEAM</span>
-
                 <h1>Faculty Members <span>&</span> Staff</h1>
-
-                <p>
-                    Meet the dedicated educators and professionals who inspire,
-                    guide and shape the future of our students.
-                </p>
-
+                <p>Meet the dedicated educators and professionals who inspire, guide and shape the future of our
+                    students.</p>
                 <div class="hero-breadcrumb">
                     <a href="index.html">Home</a>
                     <i class="fa-solid fa-angle-right"></i>
                     <span>Faculty Members & Staff</span>
                 </div>
-
             </div>
-
             <div class="hero-decoration hero-circle-one"></div>
             <div class="hero-decoration hero-circle-two"></div>
-
         </section>
 
-
-        <!-- INTRO SECTION -->
         <section class="faculty-intro section-container">
-
             <div class="intro-text">
-
                 <span class="section-label">MEET OUR TEAM</span>
-
                 <h2>Learn From The <span>Best Minds</span></h2>
-
-                <p>
-                    At Shree KKarni Universe College, our faculty members are
-                    committed to academic excellence, practical learning and
-                    the overall development of every student.
-                </p>
-
+                <p>At Shree KKarni Universe College, our faculty members are committed to academic excellence, practical
+                    learning and the overall development of every student.</p>
             </div>
-
             <div class="intro-highlight">
-
                 <div class="highlight-icon">
                     <i class="fa-solid fa-graduation-cap"></i>
                 </div>
-
                 <div>
                     <h3>Dedicated Educators</h3>
                     <p>Guiding students towards knowledge and success.</p>
                 </div>
-
             </div>
-
         </section>
 
-
-        <!-- FACULTY SECTION -->
         <section class="faculty-section section-container">
-
             <div class="section-heading">
-
                 <div>
-                    <span class="section-label">OUR PEOPLE</span>
+                    <span class="section-label">OUR GENIUS MINDS</span>
                     <h2>Meet Our Faculty</h2>
                     <p>Explore our experienced teaching professionals.</p>
                 </div>
-
-                <div class="faculty-count">
-                    <i class="fa-solid fa-users"></i>
-                    <span id="facultyCount">15 Faculty Members</span>
-                </div>
-
             </div>
 
-
-            <!-- SEARCH AND FILTER -->
             <div class="faculty-controls">
-
                 <div class="search-box">
                     <i class="fa-solid fa-magnifying-glass"></i>
-
-                    <input type="text"
-                        id="facultySearch"
-                        placeholder="Search faculty by name, post or subject...">
+                    <input type="text" id="facultySearch" placeholder="Search faculty by name, post or subject...">
                 </div>
-
                 <div class="filter-box">
                     <i class="fa-solid fa-filter"></i>
-
                     <select id="departmentFilter">
                         <option value="all">All Departments</option>
                         <option value="Management">Management</option>
                         <option value="Computer Science">Computer Science</option>
-                        <option value="Commerce">Commerce</option>
-                        <option value="Science">Science</option>
+                        <option value="Accounts">Accounts</option>
+                        <option value="office management">Office management</option>
                         <option value="Arts">Arts</option>
                     </select>
                 </div>
-
             </div>
 
-
-            <!-- FACULTY CARDS -->
             <div class="faculty-grid" id="facultyGrid">
-
-
-                <!-- FACULTY 01 -->
-                <article class="faculty-card" data-department="Management">
-
+                <article class="faculty-card" data-department="Computer Science">
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Kusum-mam.png"
-                            alt="Dr. Rajesh Sharma">
-
-                        <span class="faculty-department">Management</span>
+                        <img src="faculty-images/vijay_sir1.png" alt="Dr. Vijay sir">
+                        <span class="faculty-department">College Administration</span>
                     </div>
+                    <div class="faculty-card-body">
+                        <h3>Dr. Vijay Singh Rathore</h3>
+                        <p class="faculty-designation">Director</p>
+                        <div class="faculty-info">
+                            <p><i class="fa-solid fa-book-open"></i> Course: BCA</p>
+                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 20+ Years</p>
+                        </div>
+                    </div>
+                </article>
 
+                <article class="faculty-card" data-department="Computer Science">
+                    <div class="faculty-card-image">
+                        <img src="faculty-images/Kusum-mam.png" alt="Dr. Kusum mam">
+                        <span class="faculty-department">College Administration</span>
+                    </div>
                     <div class="faculty-card-body">
                         <h3>Dr. Kusum Rajawat</h3>
-
                         <p class="faculty-designation">Principal</p>
-
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Subject: Management</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: BCA</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 18+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 15+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 02 -->
-                <article class="faculty-card" data-department="Commerce">
-
+                <article class="faculty-card" data-department="Computer Science">
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Monika-mam.png"
-                            alt="Dr. Monika Sharma">
-
+                        <img src="faculty-images/Monika-mam.png" alt="Dr. Monika Sharma">
                         <span class="faculty-department">Computer Science</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Dr. Monika Sharma</h3>
-
                         <p class="faculty-designation">Associate Professor</p>
-
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Coordinator BCA & BBA</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: BCA</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 12+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 03 -->
                 <article class="faculty-card" data-department="Computer Science">
-
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Kirti-mam.png"
-                            alt="Dr. Kirti Shekhawat">
-
+                        <img src="faculty-images/Kirti-mam.png" alt="Dr. Kirti Shekhawat">
                         <span class="faculty-department">Computer Science</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Dr. Kirti Shekhawat</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Associate Professor</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Teaching Assistant BCA</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: BCA</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 8+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 04 -->
                 <article class="faculty-card" data-department="Management">
-
                     <div class="faculty-card-image">
-                        <img src="faculty-images/pinki-mam.png"
-                            alt="Dr. Pinki Sharma">
-
-                        <span class="faculty-department">Science</span>
+                        <img src="faculty-images/pinki-mam.png" alt="Dr. Pinki Sharma">
+                        <span class="faculty-department">Management Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Dr. Pinki Sharma</h3>
-
                         <p class="faculty-designation">Associate Professor</p>
-
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Teaching Assistant BBA</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: BBA</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 10+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 05 -->
                 <article class="faculty-card" data-department="Management">
-
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Kritika-mam.png"
-                            alt="Dr. Kritika Gupta">
-
-                        <span class="faculty-department">Management</span>
+                        <img src="faculty-images/Kritika-mam.png" alt="Dr. Kritika Gupta">
+                        <span class="faculty-department">Management Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Dr. Kritika Gupta</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Associate Professor</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Teaching Assistant BBA</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: BBA</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 7+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 06 -->
                 <article class="faculty-card" data-department="Arts">
-
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Kajal-mam.png"
-                            alt="Dr. Kajal Choudhary">
-
-                        <span class="faculty-department">Arts</span>
+                        <img src="faculty-images/Kajal-mam.png" alt="Dr. Kajal Choudhary">
+                        <span class="faculty-department">Arts Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Dr. Kajal Choudhary</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Associate Professor</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Teaching Assistant BA</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: B.A</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 6+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 07 -->
                 <article class="faculty-card" data-department="Management">
-
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Sanjay-sir.png"
-                            alt="Sanjay Choudhary">
-
-                        <span class="faculty-department">Management</span>
+                        <img src="faculty-images/Sanjay-sir.png" alt="Sanjay Choudhary">
+                        <span class="faculty-department">Management Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Mr. Sanjay Choudhary</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Associate Professor</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Subject: Business Laws</p>
-                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 14+ Years</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: BBA</p>
+                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: MBA</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 08 -->
                 <article class="faculty-card" data-department="Arts">
-
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Mukesh-sir.png"
-                            alt="Mr. Mukesh Saini">
-
-                        <span class="faculty-department">Arts</span>
+                        <img src="faculty-images/Mukesh-sir.png" alt="Mr. Mukesh Saini">
+                        <span class="faculty-department">Arts Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Mr. Mukesh Saini</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Associate Professor</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Subject: Arts</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: B.A</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: M.A</p>
                             <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 09 -->
-                <article class="faculty-card" data-department="Science">
-
+                <article class="faculty-card" data-department="Arts">
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Dinesh-sir.png"
-                            alt="Mr. Dinesh Kumar Verma">
-
-                        <span class="faculty-department">Arts</span>
+                        <img src="faculty-images/Dinesh-sir.png" alt="Mr. Dinesh Kumar Verma">
+                        <span class="faculty-department">Arts Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Mr. Dinesh Kumar Verma</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Associate Professor</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Subject: Arts</p>
+                            <p><i class="fa-solid fa-book-open"></i> Course: B.A</p>
                             <p><i class="fa-solid fa-graduation-cap"></i> Qualification: M.A</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 6+ Years</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 10 -->
-                <article class="faculty-card" data-department="Management">
-
+                <article class="faculty-card" data-department="office management">
                     <div class="faculty-card-image">
-                        <img src="faculty-images/vikas-sir.png"
-                            alt="Mr. Vikas Chouhan">
-
-                        <span class="faculty-department">Arts</span>
+                        <img src="faculty-images/vikas-sir.png" alt="Mr. Vikas Chouhan">
+                        <span class="faculty-department">Administration Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Mr. Vikas Chouhan</h3>
-
                         <p class="faculty-designation">Office Administration Staff</p>
-
                         <div class="faculty-info">
-                            <!-- <p><i class="fa-solid fa-book-open"></i> Subject: History</p> -->
                             <p><i class="fa-solid fa-graduation-cap"></i> Department: Administration</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Role: Office Operations & Administrative Support</p>
+                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: M.Sc-CS</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Role: Office Operations & Administrative Support
+                            </p>
                         </div>
                     </div>
-
                 </article>
 
-
-                <!-- FACULTY 11 -->
-                <article class="faculty-card" data-department="Management">
-
+                <article class="faculty-card" data-department="office management">
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Divya-mam.png"
-                            alt="Ms. Divya Tanwar">
-
-                        <span class="faculty-department">Management</span>
+                        <img src="faculty-images/Divya-mam.png" alt="Ms. Divya Tanwar">
+                        <span class="faculty-department">Administration Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Ms. Divya Tanwar</h3>
-
-                        <p class="faculty-designation">Reception & Front Office Executive</p>
-
+                        <p class="faculty-designation">Office Administration Staff</p>
                         <div class="faculty-info">
-                            <!-- <p><i class="fa-solid fa-book-open"></i> </p> -->
                             <p><i class="fa-solid fa-graduation-cap"></i> Department: Administration</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Role: Student Assistance & Reception Management</p>
+                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: M.A</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Role: Office Operations & Administrative Support
+                            </p>
                         </div>
                     </div>
-
                 </article>
 
-                <!-- FACULTY 12 -->
-                <article class="faculty-card" data-department="Computer Science">
-
+                <article class="faculty-card" data-department="Accounts">
                     <div class="faculty-card-image">
-                        <img src="faculty-images/Ashish-sir.png"
-                            alt="Mr. Ashish Choudhary">
-
-                        <span class="faculty-department">Computer Science</span>
+                        <img src="faculty-images/Ashish-sir.png" alt="Mr. Ashish Choudhary">
+                        <span class="faculty-department">Accounts Department</span>
                     </div>
-
                     <div class="faculty-card-body">
                         <h3>Mr. Ashish Choudhary</h3>
-
-                        <p class="faculty-designation">Assistant Professor</p>
-
+                        <p class="faculty-designation">Accountant</p>
                         <div class="faculty-info">
-                            <p><i class="fa-solid fa-book-open"></i> Subject: BCA</p>
-                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: Ph.D.</p>
-                            <p><i class="fa-solid fa-briefcase"></i> Experience: 6+ Years</p>
+                            <p><i class="fa-solid fa-book-open"></i> Department: Accounts</p>
+                            <p><i class="fa-solid fa-graduation-cap"></i> Qualification: B.Com</p>
+                            <p><i class="fa-solid fa-briefcase"></i> Experience: 5+ Years</p>
                         </div>
                     </div>
-
                 </article>
-
             </div>
 
-
-            <!-- NO RESULTS -->
             <div class="no-results" id="noResults">
-
                 <i class="fa-solid fa-user-slash"></i>
-
                 <h3>No Faculty Found</h3>
-
                 <p>Try searching with another name or department.</p>
-
             </div>
-
         </section>
 
-
-        <!-- BOTTOM MESSAGE -->
         <section class="faculty-message">
-
             <div class="message-content">
-
                 <div class="message-icon">
                     <i class="fa-solid fa-book-open-reader"></i>
                 </div>
-
                 <div>
                     <h2>Education Begins With Great Teachers</h2>
-
-                    <p>
-                        Our faculty believes in creating an environment where
-                        every student can learn, grow and achieve their goals.
-                    </p>
+                    <p>Our faculty believes in creating an environment where every student can learn, grow and achieve
+                        their goals.</p>
                 </div>
-
             </div>
-
         </section>
-
     </main>
 
-
     <div id="footer"></div>
-
-
     <script src="components/components.js"></script>
     <script src="faculty.js"></script>
-
 </body>
 
 </html>
