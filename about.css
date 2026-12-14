@@ -597,6 +597,47 @@ main .about-container {
     line-height: 1.9;
 }
 
+.vision-video-link {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.vision-video-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 28px;
+    background: var(--primary);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.vision-video-link a:hover {
+    background: var(--dark-red);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(181, 18, 24, 0.2);
+}
+
+.vision-video-link a i:first-child {
+    font-size: 23px;
+}
+
+.vision-video-link a i:last-child {
+    font-size: 13px;
+}
+
+@media (max-width: 576px) {
+    .vision-video-link a {
+        padding: 13px 18px;
+        font-size: 13px;
+        gap: 9px;
+    }
+}
 .international-section {
     padding: 90px 0;
     background: linear-gradient(120deg, #850d13, #a71118);
