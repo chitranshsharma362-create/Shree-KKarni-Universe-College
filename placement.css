@@ -1,31 +1,3 @@
-/* :root {
-    --primary: #b51218;
-    --dark-red: #850d13;
-    --light-red: #fff4f4;
-    --blue: #174a8b;
-    --text: #252525;
-    --muted: #666;
-    --white: #ffffff;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text);
-} */
-
-
-/* ================= HERO SECTION ================= */
-
 .placement-hero {
     position: relative;
     overflow: hidden;
@@ -1043,116 +1015,57 @@ body {
 /* ================= RESPONSIVE ================= */
 
 @media (max-width: 1100px) {
+    .placement-hero {
+        padding: 75px 5%;
+    }
 
     .hero-container {
         grid-template-columns: 1.1fr 0.9fr;
         gap: 15px;
     }
 
-    .hero-floating {
-        transform: scale(0.9);
-    }
-
-    .help-layout {
-        grid-template-columns: minmax(115px, 1fr) minmax(0, 550px) minmax(115px, 1fr);
-        gap: 10px;
-    }
-
-    .side-bubble {
-        width: 110px;
-        height: 110px;
-        font-size: 11px;
-    }
-
-    .help-structure {
-        padding: 22px 22px 27px;
-    }
-}
-
-
-/* TABLET */
-
-@media (max-width: 850px) {
-
-    .placement-hero {
-        padding: 65px 5%;
-    }
-
-    .hero-container {
-        grid-template-columns: 1fr 0.8fr;
-        gap: 5px;
-    }
-
     .hero-content h1 {
-        font-size: 43px;
-    }
-
-    .hero-content > p {
-        font-size: 14px;
+        font-size: clamp(38px, 4.5vw, 52px);
     }
 
     .hero-floating {
-        transform: scale(0.78);
-        transform-origin: center center;
-        margin-left: -20px;
-    }
-
-    .help-section {
-        padding: 70px 4% 80px;
+        max-width: 420px;
+        transform: scale(0.9);
+        transform-origin: center;
     }
 
     .help-layout {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .help-structure {
-        grid-row: 1;
-        max-width: 600px;
-    }
-
-    .help-floating-side {
-        height: auto;
-        flex-direction: row;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 18px;
-    }
-
-    .help-left {
-        grid-row: 2;
-    }
-
-    .help-right {
-        grid-row: 3;
-    }
-
-    .help-left .side-bubble,
-    .help-right .side-bubble {
-        margin: 0;
+        grid-template-columns: minmax(100px, 1fr) minmax(0, 550px) minmax(100px, 1fr);
+        gap: 10px;
     }
 
     .side-bubble {
         width: 105px;
         height: 105px;
+        font-size: 11px;
+    }
+
+    .help-structure {
+        padding: 22px 20px 27px;
+    }
+
+    .help-pillars {
+        gap: 9px;
+        padding: 0 12px;
     }
 
     .placement-details-container {
-        gap: 45px;
+        gap: 40px;
     }
 
     .placement-image {
-        height: 390px;
+        height: 400px;
     }
 }
 
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
+@media (max-width: 850px) {
     .placement-hero {
-        padding: 50px 6% 55px;
+        padding: 65px 5%;
     }
 
     .hero-container {
@@ -1161,70 +1074,161 @@ body {
     }
 
     .hero-content {
-        max-width: 100%;
+        max-width: 750px;
+        margin: auto;
+        text-align: center;
     }
 
     .hero-content h1 {
-        font-size: 39px;
+        font-size: 46px;
     }
 
     .hero-content > p {
-        font-size: 14px;
-        line-height: 1.8;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-note,
+    .hero-bottom-text {
+        justify-content: center;
     }
 
     .hero-floating {
         width: 100%;
-        max-width: 380px;
-        height: 300px;
+        max-width: 450px;
+        height: 350px;
         transform: none;
         margin: 0 auto;
     }
 
-    .bubble-quality {
-        width: 145px;
-        height: 145px;
-        left: 15px;
-        top: 5px;
+    .help-section {
+        padding: 70px 5% 80px;
     }
 
-    .bubble-skills {
-        width: 155px;
-        height: 155px;
-        right: 5px;
-        top: 110px;
+    .help-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
     }
 
-    .bubble-career {
-        width: 120px;
-        height: 120px;
-        left: 30px;
-        bottom: 0;
+    .help-structure {
+        order: 1;
+        width: 100%;
+        max-width: 620px;
     }
 
-    .bubble-icon {
-        width: 43px;
-        height: 43px;
-        font-size: 20px;
+    .help-floating-side {
+        display: none;
     }
 
-    .float-bubble span {
-        font-size: 12px;
+    .placement-details {
+        padding: 70px 5%;
     }
 
-    .bubble-career .bubble-icon {
-        width: 36px;
-        height: 36px;
-        font-size: 17px;
+    .placement-details-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
     }
 
-    .bubble-career span {
+    .placement-image {
+        height: 350px;
+    }
+
+    .placement-text h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .placement-hero {
+        padding: 50px 5% 45px;
+    }
+
+    .hero-container {
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 37px;
+        line-height: 1.2;
+    }
+
+    .hero-tag {
         font-size: 10px;
+        padding: 9px 14px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 23px;
+    }
+
+    .hero-btn {
+        padding: 13px 20px;
+        font-size: 13px;
+    }
+
+    .hero-note {
+        font-size: 12px;
+        margin-top: 20px;
     }
 
     .hero-bottom-text {
         font-size: 11px;
         line-height: 1.6;
+        margin-top: 18px;
+    }
+
+    .hero-floating {
+        max-width: 350px;
+        height: 275px;
+    }
+
+    .bubble-quality {
+        width: 130px;
+        height: 130px;
+        top: 5px;
+        left: 5px;
+    }
+
+    .bubble-skills {
+        width: 145px;
+        height: 145px;
+        top: 95px;
+        right: 0;
+    }
+
+    .bubble-career {
+        width: 110px;
+        height: 110px;
+        bottom: 0;
+        left: 25px;
+    }
+
+    .bubble-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .float-bubble {
+        gap: 7px;
+    }
+
+    .float-bubble span {
+        font-size: 11px;
+    }
+
+    .bubble-career .bubble-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .bubble-career span {
+        font-size: 10px;
     }
 
     .help-section {
@@ -1232,7 +1236,7 @@ body {
     }
 
     .help-section-heading {
-        margin-bottom: 35px;
+        margin-bottom: 30px;
     }
 
     .help-section-heading h2 {
@@ -1241,11 +1245,12 @@ body {
 
     .help-section-heading > p {
         font-size: 13px;
+        line-height: 1.8;
     }
 
     .help-intro-points {
         gap: 9px;
-        margin: 20px 0 28px;
+        margin: 22px 0 25px;
     }
 
     .help-intro-points div {
@@ -1258,24 +1263,7 @@ body {
     }
 
     .help-layout {
-        gap: 20px;
-    }
-
-    .help-floating-side {
-        gap: 12px;
-    }
-
-    .side-bubble {
-        width: 95px;
-        height: 95px;
-        gap: 6px;
-        font-size: 10px;
-    }
-
-    .side-bubble i {
-        width: 30px;
-        height: 30px;
-        font-size: 14px;
+        gap: 0;
     }
 
     .help-structure {
@@ -1284,15 +1272,15 @@ body {
     }
 
     .help-roof {
-        height: 125px;
+        height: 120px;
     }
 
     .roof-text {
-        padding-top: 27px;
+        padding-top: 25px;
     }
 
     .roof-text h2 {
-        font-size: 18px;
+        font-size: 19px;
     }
 
     .roof-text h3 {
@@ -1304,119 +1292,206 @@ body {
     }
 
     .help-pillars {
-        gap: 6px;
-        padding: 0 7px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 5px;
+        padding: 0 5px;
     }
 
     .pillar-icon {
-        height: 40px;
+        height: 42px;
         font-size: 15px;
     }
 
     .pillar-body {
-        height: 145px;
+        height: 140px;
     }
 
     .pillar-label {
-        font-size: 10px;
-        width: 135px;
+        width: 125px;
+        font-size: 9px;
+        letter-spacing: 0.4px;
     }
 
     .help-base {
-        height: 14px;
+        height: 13px;
+        margin: 0 5px;
     }
 
     .placement-details {
-        padding: 50px 5%;
+        padding: 55px 5%;
     }
 
     .placement-details-container {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 35px;
     }
 
     .placement-image {
-        height: 270px;
+        width: 100%;
+        height: 280px;
+    }
+
+    .placement-image::before {
+        top: -9px;
+        left: -9px;
+    }
+
+    .image-label {
+        bottom: 12px;
+        left: 12px;
+        padding: 10px 13px;
+        font-size: 11px;
     }
 
     .placement-text h2 {
-        font-size: 29px;
+        font-size: 28px;
     }
 
     .placement-text > p {
         font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .placement-features {
+        gap: 15px;
+        margin-top: 23px;
+    }
+
+    .feature-item {
+        gap: 12px;
+    }
+
+    .feature-item > i {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
     }
 }
 
-
-/* SMALL MOBILE */
-
 @media (max-width: 380px) {
+    .placement-hero {
+        padding: 45px 4% 40px;
+    }
 
     .hero-content h1 {
-        font-size: 34px;
+        font-size: 33px;
+    }
+
+    .hero-content > p {
+        font-size: 12px;
     }
 
     .hero-floating {
-        height: 270px;
+        max-width: 310px;
+        height: 255px;
     }
 
     .bubble-quality {
-        width: 130px;
-        height: 130px;
+        width: 115px;
+        height: 115px;
     }
 
     .bubble-skills {
-        width: 140px;
-        height: 140px;
-        top: 100px;
+        width: 130px;
+        height: 130px;
+        top: 90px;
     }
 
     .bubble-career {
-        width: 110px;
-        height: 110px;
+        width: 100px;
+        height: 100px;
+    }
+
+    .bubble-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .float-bubble span {
+        font-size: 10px;
+    }
+
+    .help-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .help-intro-points {
+        gap: 7px;
+    }
+
+    .help-intro-points div {
+        padding: 9px 10px;
+        font-size: 10px;
     }
 
     .help-structure {
-        padding: 12px 7px 17px;
+        padding: 12px 6px 17px;
+    }
+
+    .help-roof {
+        height: 105px;
+    }
+
+    .roof-text {
+        padding-top: 22px;
+    }
+
+    .roof-text h2 {
+        font-size: 17px;
+    }
+
+    .roof-text h3 {
+        font-size: 14px;
+    }
+
+    .roof-text p {
+        font-size: 10px;
     }
 
     .help-pillars {
         gap: 4px;
-        padding: 0 5px;
+        padding: 0 3px;
+    }
+
+    .pillar-icon {
+        height: 37px;
+        font-size: 13px;
     }
 
     .pillar-body {
-        height: 130px;
+        height: 125px;
     }
 
     .pillar-label {
-        font-size: 9px;
-        width: 120px;
+        width: 112px;
+        font-size: 8px;
+        letter-spacing: 0;
     }
 
-    .side-bubble {
-        width: 85px;
-        height: 85px;
-        font-size: 9px;
+    .help-base {
+        height: 11px;
     }
 
-    .side-bubble i {
-        width: 27px;
-        height: 27px;
-        font-size: 12px;
+    .placement-image {
+        height: 240px;
+    }
+
+    .placement-text h2 {
+        font-size: 25px;
+    }
+
+    .section-tag {
+        font-size: 10px;
     }
 }
 
-
-/* REDUCED MOTION */
-
 @media (prefers-reduced-motion: reduce) {
-
     *,
     *::before,
     *::after {
         animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
