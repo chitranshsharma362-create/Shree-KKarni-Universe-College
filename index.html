@@ -1,345 +1,684 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Welcome to Shree Karni Universe College. Explore quality education, programmes and career opportunities.">
+    <meta name="description"
+        content="Welcome to Shree Karni Universe College. Explore quality education, programmes and career opportunities.">
+    <meta name="theme-color" content="#ffffff">
     <title>Shree KKarni Universe College</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="components/head-foot.css">
+    <link rel="stylesheet" href="onbording.css">
+    <!-- <link rel="stylesheet" href="placement.css"> -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
-
-<div id="header"> </div>
-
-<section class="hero-section" id="home">
-    <div class="hero-background">
-        <div class="hero-bg-slide active" style="background-image: url('images/image\ copy.png');"></div>
-        <div class="hero-bg-slide" style="background-image: url('images/image\ copy\ 2.png');"></div>
-        <div class="hero-bg-slide" style="background-image: url('images/WhatsApp\ Image\ 2026-12-08\ at\ 13.43.05.jpeg');"></div>
-    </div>
-    <div class="hero-overlay"></div>
-    <div class="hero-container">
-        <div class="hero-content">
-            <h1 style="font-family: 'Times New Roman', Times, serif; font-size: clamp(36px, 5vw, 62px); font-weight: 800; line-height: 1.2; letter-spacing: -1.5px; margin-bottom: 22px;">
-                <span style="color: #0d085c;">WELCOME TO SHREE</span>
-                <span style="color: #B51218;">KKARNI UNIVERSE</span>
-            </h1>
-            <p>
-                Discover your potential with quality education,
-                experienced faculty and excellent learning
-                opportunities. Build your career with
-                Shree KKarni Universe College.
-            </p>
-            <div class="hero-buttons">
-                <a href="#future" class="hero-btn primary-btn">
-                    Explore Courses
+    <main class="intro-screen" id="collegeIntro">
+        <div class="intro-background-circle"></div>
+        <div class="intro-content">
+            <div class="globe-stage">
+                <img src="images/logo.png" class="college-logo" alt="Shree Karni Universe College Logo">
+            </div>
+            <div class="college-heading">
+                <span class="welcome-label">WELCOME TO</span>
+                <h1>
+                    SHREE KKARNI
+                    <span>UNIVERSE COLLEGE</span>
+                </h1>
+                <div class="heading-line"></div>
+                <p>Empowering Minds. Inspiring Futures.</p>
+            </div>
+            <div class="intro-loading">
+                <div class="loading-line"></div>
+            </div>
+            <span class="location-text">JAIPUR, RAJASTHAN</span>
+        </div>
+        <div class="intro-footer">EXCELLENCE IN EDUCATION</div>
+    </main>
+    <div id="header"></div>
+    <section class="hero-section" id="home">
+        <div class="hero-background">
+            <div class="hero-bg-slide active" style="background-image: url('images/image\ copy.png');"></div>
+            <div class="hero-bg-slide" style="background-image: url('images/image\ copy\ 2.png');"></div>
+            <div class="hero-bg-slide"
+                style="background-image: url('images/WhatsApp\ Image\ 2026-12-08\ at\ 13.43.05.jpeg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">New Addmission Open for 2027 - 28</span>
+                <h1
+                    style="font-family: 'Times New Roman', Times, serif; font-size: clamp(36px, 5vw, 62px); font-weight: 800; line-height: 1.2; letter-spacing: -1.5px; margin-bottom: 22px;">
+                    <span style="color: #0d085c;">WELCOME TO SHREE</span>
+                    <span style="color: #B51218;">KKARNI UNIVERSE</span>
+                </h1>
+                <p>
+                    Discover your potential with quality education,
+                    experienced faculty and excellent learning
+                    opportunities. Build your career with
+                    Shree KKarni Universe College.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#future" class="hero-btn primary-btn">
+                        Explore Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="addmission.html" class="hero-btn secondary-btn">
+                        Apply Now
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <div>
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Quality Education</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-user-tie"></i>
+                        <span>Expert Faculty</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-box">
+                    <img src="images/image copy.png" class="hero-right-slide active" alt="College Campus">
+                    <img src="images/image copy 3.png" class="hero-right-slide" alt="College Building">
+                    <img src="images/image copy 2.png" class="hero-right-slide" alt="College Students">
+                </div>
+                <div class="hero-badge">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <strong>Build Your Future</strong>
+                        <span>Start Your Journey Today</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-gallery">
+                <div class="about-slider">
+                    <div class="about-slide active">
+                        <img src="images/image copy.png" alt="College Students">
+                    </div>
+                    <div class="about-slide">
+                        <img src="images/image copy 2.png" alt="College Campus">
+                    </div>
+                    <div class="about-slide">
+                        <img src="images/image copy 3.png" alt="College Activities">
+                    </div>
+                </div>
+                <button class="about-arrow about-prev" aria-label="Previous Image">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="about-arrow about-next" aria-label="Next Image">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <div class="about-dots">
+                    <button class="about-dot active" aria-label="Slide 1"></button>
+                    <button class="about-dot" aria-label="Slide 2"></button>
+                    <button class="about-dot" aria-label="Slide 3"></button>
+                </div>
+                <div class="about-stats">
+                    <div class="about-stat">
+                        <h3>1200+</h3>
+                        <p>Placements</p>
+                    </div>
+                    <div class="about-stat">
+                        <h3>16+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                    <div class="about-stat">
+                        <h3>99%</h3>
+                        <p>Academic Results</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="about-tag">
+                    <i class="fa-solid fa-building-columns"></i>
+                    ABOUT SKUC
+                </span>
+                <h2>
+                    Building Bright Futures Through
+                    <span>Quality Education</span>
+                </h2>
+                <p class="about-description">
+                    <b>Shree KKarni Universe College</b>, established in 2010, is dedicated to providing quality,
+                    outcome-based education and nurturing academic excellence, innovation and overall student
+                    development.
+                </p>
+                <p class="about-description">
+                    The college is promoted by <b>Mr. Anoop Shekhawat, Mrs. Ritika Rathore (Mrs. Kamlesh Rathore), Dr.
+                        Vijay Singh Rathore and Dr. Kusum Rajawat</b>. Mr. Anoop Shekhawat and Mrs. Ritika Rathore are
+                    the founders of Universe Sansthan, while Dr. Vijay Singh Rathore and Dr. Kusum Rajawat bring over 20
+                    years of academic experience in Computer Science and Management.
+                </p>
+                <p class="about-description">
+                    In 2022, <b>Shree Karni College and Universe Girls College</b> merged to form <b>Shree KKarni
+                        Universe College</b>, a co-educational institution. Affiliated with the University of Rajasthan,
+                    the college offers diverse programmes including BA, BSc, BCom, BBA and BCA, focusing on quality
+                    education and career-oriented learning.
+                </p>
+                <a href="about.html" class="about-readmore">
+                    Discover More
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
-                <a href="addmission.html" class="hero-btn secondary-btn">Apply Now</a>
             </div>
-            <div class="hero-features">
-                <div>
-                    <i class="fa-solid fa-book-open"></i>
-                    <span>Quality Education</span>
+        </div>
+    </section>
+    <section class="leadership-section" id="team">
+        <div class="leadership-container">
+            <div class="leadership-heading">
+                <div class="leadership-heading-content">
+                    <span class="leadership-tag">THE PEOPLE BEHIND SKUC</span>
+                    <h2>Meet Our <span>Leadership</span></h2>
+                    <p>
+                        Guided by vision, driven by excellence and committed to shaping the future of every student.
+                    </p>
+                    <div class="heading-line"></div>
                 </div>
-                <div>
-                    <i class="fa-solid fa-user-tie"></i>
-                    <span>Expert Faculty</span>
+                <div class="leadership-heading-logo">
+                    <img src="images/Shri_Karni_Mata_Deshnoke.png" alt="SKUC Logo">
+                </div>
+            </div>
+            <div class="leadership-grid">
+                <div class="leader-card">
+                    <div class="leader-image-box">
+                        <img src="https://www.karniuniverse.com/images/anoop.webp"
+                            alt="Sh. Anoop Shekhawat - Founder Chairman">
+                        <div class="leader-image-overlay">
+                            <span>Founder Chairman</span>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <span class="leader-label">FOUNDER CHAIRMAN</span>
+                        <h3>Sh. Anoop Shekhawat</h3>
+                        <div class="leader-divider"></div>
+                        <p class="leader-intro">
+                            The function of education is to teach one to think critically. Beyond providing a sound
+                            education, we wish to provide our students a holistic learning experience for life.
+                        </p>
+                        <div class="leader-quote">
+                            <i class="fa-solid fa-quote-left"></i>
+                            <p>We create not the future; instead, we craft you for the future.</p>
+                        </div>
+                        <button class="leader-read-btn" onclick="openLeaderPopup('anoop')">
+                            Read Full Message
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-image-box">
+                        <img src="https://www.karniuniverse.com/images/vijay.webp"
+                            alt="Dr. Vijay Singh Rathore - Chairman and Director">
+                        <div class="leader-image-overlay">
+                            <span>Chairman & Director</span>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <span class="leader-label">CHAIRMAN & DIRECTOR</span>
+                        <h3>Dr. Vijay Singh Rathore</h3>
+                        <div class="leader-divider"></div>
+                        <p class="leader-intro">
+                            Welcome to Shree KKarni Universe. We aim to prepare students to be successful in the
+                            changing workplace through knowledge, skills and practical learning.
+                        </p>
+                        <div class="leader-quote">
+                            <i class="fa-solid fa-quote-left"></i>
+                            <p>Preparing students for tomorrow's challenges and opportunities.</p>
+                        </div>
+                        <button class="leader-read-btn" onclick="openLeaderPopup('vijay')">
+                            Read Full Message
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="hero-image">
-            <div class="hero-image-box">
-                <img src="images/image copy.png" class="hero-right-slide active" alt="College Campus">
-                <img src="images/image copy 3.png" class="hero-right-slide" alt="College Building">
-                <img src="images/image copy 2.png" class="hero-right-slide" alt="College Students">
+    </section>
+    <div class="leader-modal" id="leaderModal">
+        <div class="leader-modal-content">
+            <button class="leader-modal-close" onclick="closeLeaderPopup()" aria-label="Close Popup">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-top">
+                <span class="modal-label">MESSAGE FROM LEADERSHIP</span>
+                <h2 id="modalLeaderName"></h2>
+                <p id="modalLeaderDesignation"></p>
             </div>
-            <div class="hero-badge">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <div>
-                    <strong>Build Your Future</strong>
-                    <span>Start Your Journey Today</span>
-                </div>
+            <div class="modal-divider"></div>
+            <div class="modal-message" id="modalLeaderMessage"></div>
+            <div class="modal-bottom">
+                <span>Shree KKarni Universe College</span>
             </div>
         </div>
     </div>
-</section>
 
-<section class="about-section" id="about">
-    <div class="about-container">
-        <div class="about-gallery">
-            <div class="about-slider">
-                <div class="about-slide active">
-                    <img src="images/image copy.png" alt="College Students">
+    <section class="help-section" id="helpSection">
+
+        <div class="help-section-container">
+
+            <div class="help-section-heading">
+
+                <span class="section-tag">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    OUR CAREER APPROACH
+                </span>
+
+                <h2>
+                    The Four Pillars of <span>HELP</span>
+                </h2>
+
+                <p>
+                    Building a strong foundation for students through
+                    knowledge, skills, exposure and problem-solving abilities.
+                    We believe that true professional success comes from
+                    the right combination of learning and practical experience.
+                </p>
+
+                <!-- HELP INTRO POINTS -->
+
+                <div class="help-intro-points">
+
+                    <div>
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Strong Knowledge</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-people-group"></i>
+                        <span>Personality Growth</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-rocket"></i>
+                        <span>Career Readiness</span>
+                    </div>
+
                 </div>
-                <div class="about-slide">
-                    <img src="images/image copy 2.png" alt="College Campus">
-                </div>
-                <div class="about-slide">
-                    <img src="images/image copy 3.png" alt="College Activities">
-                </div>
+
             </div>
-            <button class="about-arrow about-prev" aria-label="Previous Image">
-                <i class="fa-solid fa-chevron-left"></i>
-            </button>
-            <button class="about-arrow about-next" aria-label="Next Image">
-                <i class="fa-solid fa-chevron-right"></i>
-            </button>
-            <div class="about-dots">
-                <button class="about-dot active" aria-label="Slide 1"></button>
-                <button class="about-dot" aria-label="Slide 2"></button>
-                <button class="about-dot" aria-label="Slide 3"></button>
+
+
+            <!-- HELP LAYOUT WITH FLOATING CIRCLES -->
+
+            <div class="help-layout">
+
+
+                <!-- LEFT FLOATING CIRCLES -->
+
+                <div class="help-floating-side help-left">
+
+                    <div class="side-bubble side-knowledge">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Knowledge</span>
+                    </div>
+
+                    <div class="side-bubble side-confidence">
+                        <i class="fa-solid fa-user-check"></i>
+                        <span>Confidence</span>
+                    </div>
+
+                    <div class="side-bubble side-learning">
+                        <i class="fa-solid fa-brain"></i>
+                        <span>Learning</span>
+                    </div>
+
+                </div>
+
+
+                <!-- HELP STRUCTURE -->
+
+                <div class="help-structure" id="helpStructure">
+
+                    <!-- ROOF -->
+
+                    <div class="help-roof">
+
+                        <div class="roof-text">
+                            <h2>4 PILLARS</h2>
+                            <h3>of HELP</h3>
+                            <p>for a Better Career</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FOUR PILLARS -->
+
+                    <div class="help-pillars">
+
+                        <div class="help-pillar academic">
+
+                            <div class="pillar-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <div class="pillar-body">
+                                <span class="pillar-label">
+                                    ACADEMIC SKILLS
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="help-pillar soft">
+
+                            <div class="pillar-icon">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+
+                            <div class="pillar-body">
+                                <span class="pillar-label">
+                                    SOFT SKILLS
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="help-pillar industrial">
+
+                            <div class="pillar-icon">
+                                <i class="fa-solid fa-industry"></i>
+                            </div>
+
+                            <div class="pillar-body">
+                                <span class="pillar-label">
+                                    INDUSTRIAL & SOCIAL EXPOSURE
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="help-pillar problem">
+
+                            <div class="pillar-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+
+                            <div class="pillar-body">
+                                <span class="pillar-label">
+                                    PROBLEM SOLVING ATTITUDE
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COMMON BASE -->
+
+                    <div class="help-base"></div>
+
+                </div>
+
+
+                <!-- RIGHT FLOATING CIRCLES -->
+
+                <div class="help-floating-side help-right">
+
+                    <div class="side-bubble side-innovation">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span>Innovation</span>
+                    </div>
+
+                    <div class="side-bubble side-experience">
+                        <i class="fa-solid fa-industry"></i>
+                        <span>Experience</span>
+                    </div>
+
+                    <div class="side-bubble side-growth">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Professional<br>Growth</span>
+                    </div>
+
+                </div>
+
             </div>
-            <div class="about-stats">
-                <div class="about-stat">
-                    <h3>1200+</h3>
-                    <p>Placements</p>
-                </div>
-                <div class="about-stat">
-                    <h3>16+</h3>
-                    <p>Years of Excellence</p>
-                </div>
-                <div class="about-stat">
-                    <h3>99%</h3>
-                    <p>Academic Results</p>
-                </div>
-            </div>
+
         </div>
 
-        <div class="about-content">
-            <span class="about-tag">
-                <i class="fa-solid fa-building-columns"></i>
-                ABOUT SKUC
+    </section>
+
+    <section class="college-updates-section">
+
+    <div class="college-updates-container">
+
+        <div class="college-updates-heading">
+
+            <span class="college-updates-tag">
+                <i class="fa-solid fa-bullhorn"></i>
+                WHAT'S HAPPENING
             </span>
+
             <h2>
-                Building Bright Futures Through
-                <span>Quality Education</span>
+                College <span>Updates</span>
             </h2>
-            <p class="about-description">
-                <b>Shree KKarni Universe College</b>, established in 2010, is dedicated to providing quality, outcome-based education and nurturing academic excellence, innovation and overall student development.
-            </p>
-            <p class="about-description">
-                The college is promoted by <b>Mr. Anoop Shekhawat, Mrs. Ritika Rathore (Mrs. Kamlesh Rathore), Dr. Vijay Singh Rathore and Dr. Kusum Rajawat</b>. Mr. Anoop Shekhawat and Mrs. Ritika Rathore are the founders of Universe Sansthan, while Dr. Vijay Singh Rathore and Dr. Kusum Rajawat bring over 20 years of academic experience in Computer Science and Management.
-            </p>
-            <p class="about-description">
-                In 2022, <b>Shree Karni College and Universe Girls College</b> merged to form <b>Shree KKarni Universe College</b>, a co-educational institution. Affiliated with the University of Rajasthan, the college offers diverse programmes including BA, BSc, BCom, BBA and BCA, focusing on quality education and career-oriented learning.
-            </p>
-            <a href="about.html" class="about-readmore">
-                Discover More
-                <i class="fa-solid fa-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</section>
 
-<section class="leadership-section" id="team">
-    <div class="leadership-container">
-        <div class="leadership-heading">
-            <div class="leadership-heading-content">
-                <span class="leadership-tag">THE PEOPLE BEHIND SKUC</span>
-                <h2>Meet Our <span>Leadership</span></h2>
-                <p>Guided by vision, driven by excellence and committed to shaping the future of every student.</p>
-                <div class="heading-line"></div>
-            </div>
-            <div class="leadership-heading-logo">
-                <img src="images/Shri_Karni_Mata_Deshnoke.png" alt="SKUC Logo">
-            </div>
+            <p>
+                Discover the latest happenings, special events and
+                memorable experiences at Shree KKarni Universe College.
+            </p>
+
         </div>
 
-        <div class="leadership-grid">
-            <div class="leader-card">
-                <div class="leader-image-box">
-                    <img src="https://www.karniuniverse.com/images/anoop.webp" alt="Sh. Anoop Shekhawat - Founder Chairman">
-                    <div class="leader-image-overlay">
-                        <span>Founder Chairman</span>
-                    </div>
-                </div>
-                <div class="leader-content">
-                    <span class="leader-label">FOUNDER CHAIRMAN</span>
-                    <h3>Sh. Anoop Shekhawat</h3>
-                    <div class="leader-divider"></div>
-                    <p class="leader-intro">
-                        The function of education is to teach one to think critically. Beyond providing a sound education, we wish to provide our students a holistic learning experience for life.
+        <div class="trip-banner">
+
+            <div class="trip-container">
+
+                <div class="trip-content">
+
+                    <span class="trip-tag">
+                        <i class="fa-solid fa-bus"></i>
+                        SPECIAL COLLEGE TRIP
+                    </span>
+
+                    <h2>
+                        A Spiritual Journey to
+                        <span>Karni Mata Temple</span>
+                    </h2>
+
+                    <p>
+                        Shree KKarni Universe College is organizing a special
+                        trip to the sacred Karni Mata Temple at Deshnok.
+                        An opportunity for students to experience spirituality,
+                        explore cultural heritage and create unforgettable memories.
                     </p>
-                    <div class="leader-quote">
-                        <i class="fa-solid fa-quote-left"></i>
-                        <p>We create not the future; instead, we craft you for the future.</p>
+
+                    <div class="trip-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Deshnok, Bikaner, Rajasthan
                     </div>
-                    <button class="leader-read-btn" onclick="openLeaderPopup('anoop')">
-                        Read Full Message
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
+
+                    <div class="trip-highlight">
+                        <i class="fa-solid fa-star"></i>
+                        Faith, Culture & Togetherness
+                    </div>
+
                 </div>
+
+                <div class="trip-image">
+                    <img src="images/college-updates/Karni-mata.png" alt="College Trip to Karni Mata Temple, Deshnok">
+                </div>
+
             </div>
 
-            <div class="leader-card">
-                <div class="leader-image-box">
-                    <img src="https://www.karniuniverse.com/images/vijay.webp" alt="Dr. Vijay Singh Rathore - Chairman and Director">
-                    <div class="leader-image-overlay">
-                        <span>Chairman & Director</span>
-                    </div>
-                </div>
-                <div class="leader-content">
-                    <span class="leader-label">CHAIRMAN & DIRECTOR</span>
-                    <h3>Dr. Vijay Singh Rathore</h3>
-                    <div class="leader-divider"></div>
-                    <p class="leader-intro">
-                        Welcome to Shree KKarni Universe. We aim to prepare students to be successful in the changing workplace through knowledge, skills and practical learning.
-                    </p>
-                    <div class="leader-quote">
-                        <i class="fa-solid fa-quote-left"></i>
-                        <p>Preparing students for tomorrow's challenges and opportunities.</p>
-                    </div>
-                    <button class="leader-read-btn" onclick="openLeaderPopup('vijay')">
-                        Read Full Message
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </div>
-            </div>
         </div>
+
     </div>
+
 </section>
 
-<div class="leader-modal" id="leaderModal">
-    <div class="leader-modal-content">
-        <button class="leader-modal-close" onclick="closeLeaderPopup()" aria-label="Close Popup">
-            <i class="fa-solid fa-xmark"></i>
-        </button>
-        <div class="modal-top">
-            <span class="modal-label">MESSAGE FROM LEADERSHIP</span>
-            <h2 id="modalLeaderName"></h2>
-            <p id="modalLeaderDesignation"></p>
-        </div>
-        <div class="modal-divider"></div>
-        <div class="modal-message" id="modalLeaderMessage"></div>
-        <div class="modal-bottom">
-            <span>Shree KKarni Universe College</span>
-        </div>
-    </div>
-</div>
 
-<section class="future-section" id="future">
-    <div class="future-container">
-        <div class="future-heading">
-            <span class="future-tag">SHAPE YOUR CAREER</span>
-            <h2>Explore Your <span>Future</span></h2>
-            <p>Choose the right course, discover your interests and take the first step towards a successful career.</p>
-        </div>
-
-        <div class="future-slider-wrapper">
-            <button class="future-arrow future-prev" aria-label="Previous Course">
-                <i class="fa-solid fa-chevron-left"></i>
-            </button>
-            <div class="future-slider">
-                <div class="future-grid">
-                    <div class="future-card">
-                        <div class="future-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                        <span class="future-category">TECHNOLOGY</span>
-                        <h3>Bachelor of Computer Applications</h3>
-                        <p>Develop programming, software development and modern technology skills.</p>
-                        <div class="future-careers">
-                            <strong>Career Opportunities</strong>
-                            <span>Software Developer</span>
-                            <span>Web Developer</span>
-                            <span>IT Professional</span>
+    <section class="future-section" id="future">
+        <div class="future-container">
+            <div class="future-heading">
+                <span class="future-tag">SHAPE YOUR CAREER</span>
+                <h2>Explore Your <span>Future</span></h2>
+                <p>
+                    Choose the right course, discover your interests and take the first step towards a successful
+                    career.
+                </p>
+            </div>
+            <div class="future-slider-wrapper">
+                <button class="future-arrow future-prev" aria-label="Previous Course">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="future-slider">
+                    <div class="future-grid">
+                        <div class="future-card">
+                            <div class="future-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <span class="future-category">TECHNOLOGY</span>
+                            <h3>Bachelor of Computer Applications</h3>
+                            <p>
+                                Develop programming, software development and modern technology skills.
+                            </p>
+                            <div class="future-careers">
+                                <strong>Career Opportunities</strong>
+                                <span>Software Developer</span>
+                                <span>Web Developer</span>
+                                <span>IT Professional</span>
+                            </div>
+                            <a href="programes.html" class="future-btn">
+                                Explore Course
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="programes.html" class="future-btn">Explore Course <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="future-card">
-                        <div class="future-icon"><i class="fa-solid fa-chart-line"></i></div>
-                        <span class="future-category">MANAGEMENT</span>
-                        <h3>Bachelor of Business Administration</h3>
-                        <p>Build business knowledge, leadership and management skills.</p>
-                        <div class="future-careers">
-                            <strong>Career Opportunities</strong>
-                            <span>Business Manager</span>
-                            <span>Marketing Executive</span>
-                            <span>Entrepreneur</span>
+                        <div class="future-card">
+                            <div class="future-icon">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <span class="future-category">MANAGEMENT</span>
+                            <h3>Bachelor of Business Administration</h3>
+                            <p>
+                                Build business knowledge, leadership and management skills.
+                            </p>
+                            <div class="future-careers">
+                                <strong>Career Opportunities</strong>
+                                <span>Business Manager</span>
+                                <span>Marketing Executive</span>
+                                <span>Entrepreneur</span>
+                            </div>
+                            <a href="programes.html" class="future-btn">
+                                Explore Course
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="programes.html" class="future-btn">Explore Course <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="future-card">
-                        <div class="future-icon"><i class="fa-solid fa-calculator"></i></div>
-                        <span class="future-category">COMMERCE</span>
-                        <h3>Bachelor of Commerce</h3>
-                        <p>Understand accounting, finance, taxation and business operations.</p>
-                        <div class="future-careers">
-                            <strong>Career Opportunities</strong>
-                            <span>Accountant</span>
-                            <span>Banking Professional</span>
-                            <span>Financial Analyst</span>
+                        <div class="future-card">
+                            <div class="future-icon">
+                                <i class="fa-solid fa-calculator"></i>
+                            </div>
+                            <span class="future-category">COMMERCE</span>
+                            <h3>Bachelor of Commerce</h3>
+                            <p>
+                                Understand accounting, finance, taxation and business operations.
+                            </p>
+                            <div class="future-careers">
+                                <strong>Career Opportunities</strong>
+                                <span>Accountant</span>
+                                <span>Banking Professional</span>
+                                <span>Financial Analyst</span>
+                            </div>
+                            <a href="programes.html" class="future-btn">
+                                Explore Course
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="programes.html" class="future-btn">Explore Course <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="future-card">
-                        <div class="future-icon"><i class="fa-solid fa-flask"></i></div>
-                        <span class="future-category">SCIENCE</span>
-                        <h3>Bachelor of Science</h3>
-                        <p>Explore scientific concepts, analytical thinking and practical knowledge.</p>
-                        <div class="future-careers">
-                            <strong>Career Opportunities</strong>
-                            <span>Research Assistant</span>
-                            <span>Laboratory Professional</span>
-                            <span>Science Educator</span>
+                        <div class="future-card">
+                            <div class="future-icon">
+                                <i class="fa-solid fa-flask"></i>
+                            </div>
+                            <span class="future-category">SCIENCE</span>
+                            <h3>Bachelor of Science</h3>
+                            <p>
+                                Explore scientific concepts, analytical thinking and practical knowledge.
+                            </p>
+                            <div class="future-careers">
+                                <strong>Career Opportunities</strong>
+                                <span>Research Assistant</span>
+                                <span>Laboratory Professional</span>
+                                <span>Science Educator</span>
+                            </div>
+                            <a href="programes.html" class="future-btn">
+                                Explore Course
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="programes.html" class="future-btn">Explore Course <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="future-card">
-                        <div class="future-icon"><i class="fa-solid fa-book-open"></i></div>
-                        <span class="future-category">ARTS & HUMANITIES</span>
-                        <h3>Bachelor of Arts</h3>
-                        <p>Develop communication, critical thinking and social understanding.</p>
-                        <div class="future-careers">
-                            <strong>Career Opportunities</strong>
-                            <span>Civil Services Aspirant</span>
-                            <span>Journalist</span>
-                            <span>Educator</span>
+                        <div class="future-card">
+                            <div class="future-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <span class="future-category">ARTS & HUMANITIES</span>
+                            <h3>Bachelor of Arts</h3>
+                            <p>
+                                Develop communication, critical thinking and social understanding.
+                            </p>
+                            <div class="future-careers">
+                                <strong>Career Opportunities</strong>
+                                <span>Civil Services Aspirant</span>
+                                <span>Journalist</span>
+                                <span>Educator</span>
+                            </div>
+                            <a href="programes.html" class="future-btn">
+                                Explore Course
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="programes.html" class="future-btn">Explore Course <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="future-card">
-                        <div class="future-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                        <span class="future-category">POSTGRADUATION</span>
-                        <h3>Master of Arts</h3>
-                        <p>Gain advanced subject knowledge and develop expertise in your chosen field.</p>
-                        <div class="future-careers">
-                            <strong>Career Opportunities</strong>
-                            <span>Researcher</span>
-                            <span>Lecturer (with required eligibility)</span>
-                            <span>Subject Specialist</span>
+                        <div class="future-card">
+                            <div class="future-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <span class="future-category">POSTGRADUATION</span>
+                            <h3>Master of Arts</h3>
+                            <p>
+                                Gain advanced subject knowledge and develop expertise in your chosen field.
+                            </p>
+                            <div class="future-careers">
+                                <strong>Career Opportunities</strong>
+                                <span>Researcher</span>
+                                <span>Lecturer (with required eligibility)</span>
+                                <span>Subject Specialist</span>
+                            </div>
+                            <a href="programes.html" class="future-btn">
+                                Explore Course
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="programes.html" class="future-btn">Explore Course <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
+                <button class="future-arrow future-next" aria-label="Next Course">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
             </div>
-            <button class="future-arrow future-next" aria-label="Next Course">
-                <i class="fa-solid fa-chevron-right"></i>
-            </button>
+            <div class="future-dots"></div>
+            <div class="future-bottom">
+                <h3>Your Journey to Success Begins Here!</h3>
+                <p>
+                    Choose a course that matches your passion and career goals.
+                </p>
+                <a href="#" class="enquiry-btn" id="openEnquiryHome">
+                    Get Admission Information
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
         </div>
-
-        <div class="future-dots"></div>
-
-        <div class="future-bottom">
-            <h3>Your Journey to Success Begins Here!</h3>
-            <p>Choose a course that matches your passion and career goals.</p>
-            <a href="#" class="enquiry-btn" id="openEnquiryHome">
-                Get Admission Information
-                <i class="fa-solid fa-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</section>
-
-<div id="footer"> </div>
-
-<script src="script.js"></script>
-<script src="components/components.js"></script>
+    </section>
+    <div id="footer"></div>
+    <script src="script.js"></script>
+    <script src="components/components.js"></script>
+    <script src="onbording.js"></script>
+    <script src="placement.js"></script>
 </body>
+
 </html>
