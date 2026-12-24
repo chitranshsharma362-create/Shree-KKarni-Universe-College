@@ -1,8 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    /* =====================================
-       PROGRAMME HERO SLIDESHOW
-    ===================================== */
 
     const heroPhotos = document.querySelectorAll(
         ".programmes-hero-gallery .hero-photo"
@@ -25,10 +22,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-
-    /* =====================================
-       PROGRAMME SLIDER
-    ===================================== */
 
     const sliders = document.querySelectorAll(".programme-slider");
 
@@ -289,10 +282,9 @@ document.addEventListener("DOMContentLoaded", function () {
             subtitle: "Build your future in computer technology.",
             seats: "120",
             duration: "3 Years",
-            fees: "₹69,000 / Year",
+            fees: "₹35,000 / Semester",
             type: "Undergraduate",
             department: "Computer Science",
-            website: "https://www.karniuniverse.com/program-b-c-a.php",
             description: "BCA focuses on programming, computer applications, databases and web technologies. It helps students build a foundation for careers in the IT industry."
         },
 
@@ -303,27 +295,11 @@ document.addEventListener("DOMContentLoaded", function () {
             subtitle: "Learn business and management skills.",
             seats: "60",
             duration: "3 Years",
-            fees: "₹46,500 / Year",
+            fees: "₹25,000 / Semester",
             type: "Undergraduate",
             department: "Management",
-            website: "https://www.karniuniverse.com/program-b-b-a.php",
             description: "BBA introduces students to business management, marketing, finance, human resources and organisational practices."
         },
-
-
-        bcom: {
-            category: "UNDERGRADUATE PROGRAMME",
-            title: "Bachelor of Commerce (B.Com)",
-            subtitle: "Explore commerce, accounting and finance.",
-            seats: "120",
-            duration: "3 Years",
-            fees: "₹25,000 / Year",
-            type: "Undergraduate",
-            department: "Commerce",
-            website: "https://www.karniuniverse.com/program-bcom.php",
-            description: "B.Com develops knowledge of accounting, business, economics, taxation and financial management."
-        },
-
 
         ba: {
             category: "UNDERGRADUATE PROGRAMME",
@@ -331,25 +307,10 @@ document.addEventListener("DOMContentLoaded", function () {
             subtitle: "Explore humanities and social sciences.",
             seats: "120",
             duration: "3 Years",
-            fees: "₹27,000 / Year",
+            fees: "₹13,000 / Semester",
             type: "Undergraduate",
             department: "Arts",
-            website: "https://www.karniuniverse.com/program-b-ma.php",
             description: "B.A. provides academic learning in humanities and social sciences, developing communication, analytical and critical-thinking skills."
-        },
-
-
-        bsc: {
-            category: "UNDERGRADUATE PROGRAMME",
-            title: "Bachelor of Science (B.Sc.)",
-            subtitle: "Build your foundation in science.",
-            seats: "120",
-            duration: "3 Years",
-            fees: "₹25,000 / Year",
-            type: "Undergraduate",
-            department: "Science",
-            website: "https://www.karniuniverse.com/program-bsc-.php",
-            description: "B.Sc. focuses on scientific concepts and analytical learning. The college lists Mathematics and Biology options."
         },
 
 
@@ -359,11 +320,10 @@ document.addEventListener("DOMContentLoaded", function () {
             subtitle: "Advance your knowledge and subject expertise.",
             seats: "40",
             duration: "2 Years",
-            fees: "₹25,000 / Year",
+            fees: "₹13000 / Semester",
             type: "Postgraduate",
             department: "Arts",
             specialization: "Political Science / Geography",
-            website: "https://www.karniuniverse.com/program-bma-poltical-.php",
             description: "M.A. is a postgraduate programme offering advanced subject knowledge in Political Science and Geography."
         }
 
@@ -479,16 +439,7 @@ document.addEventListener("DOMContentLoaded", function () {
             </p>
 
 
-            <a href="${course.website}"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="programme-official-link">
-
-                View Official Details
-
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-            </a>
+          
 
 
             <p class="programme-fee-note">

@@ -1,39 +1,17 @@
-/* :root {
-    --primary: #b51218;
-    --dark-red: #850d13;
-    --light-red: #fff4f4;
-    --blue: #174a8b;
-    --text: #252525;
-    --muted: #666;
-    --white: #ffffff;
+:root {
+    --placement-primary: #b51218;
+    --placement-dark: #850d13;
+    --placement-blue: #174a8b;
+    --placement-text: #252525;
+    --placement-muted: #666;
+    --placement-white: #fff;
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text);
-} */
-
-
-/* ================= HERO SECTION ================= */
 
 .placement-hero {
     position: relative;
     overflow: hidden;
     padding: 85px 6%;
-    background:
-        radial-gradient(circle at 10% 20%, rgba(181, 18, 24, 0.13), transparent 30%),
-        radial-gradient(circle at 90% 80%, rgba(23, 74, 139, 0.13), transparent 32%),
-        linear-gradient(120deg, #fffafa, #fff1f1 55%, #f1f5ff);
+    background: radial-gradient(circle at 10% 20%, rgba(181, 18, 24, 0.13), transparent 30%), radial-gradient(circle at 90% 80%, rgba(23, 74, 139, 0.13), transparent 32%), linear-gradient(120deg, #fffafa, #fff1f1 55%, #f1f5ff);
 }
 
 .placement-hero::before {
@@ -45,6 +23,7 @@ body {
     border-radius: 50%;
     right: -120px;
     bottom: -170px;
+    pointer-events: none;
 }
 
 .placement-hero::after {
@@ -56,6 +35,7 @@ body {
     border-radius: 50%;
     left: -90px;
     top: -80px;
+    pointer-events: none;
 }
 
 .hero-container {
@@ -64,7 +44,7 @@ body {
     max-width: 1250px;
     margin: auto;
     display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: center;
     gap: 35px;
 }
@@ -80,7 +60,7 @@ body {
     padding: 10px 17px;
     border-radius: 30px;
     background: #ffe3e5;
-    color: var(--primary);
+    color: var(--placement-primary);
     border: 1px solid #f4c5c8;
     font-size: 12px;
     font-weight: 700;
@@ -114,10 +94,11 @@ body {
 .hero-btn {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 13px;
     padding: 15px 25px;
     background: linear-gradient(135deg, #b51218, #850d13);
-    color: white;
+    color: #fff;
     text-decoration: none;
     border-radius: 6px;
     font-size: 14px;
@@ -151,7 +132,7 @@ body {
     align-items: center;
     gap: 9px;
     margin-top: 25px;
-    color: var(--blue);
+    color: var(--placement-blue);
     font-size: 13px;
     font-weight: 600;
 }
@@ -159,9 +140,6 @@ body {
 .hero-bottom-text i {
     color: #e0a52b;
 }
-
-
-/* ================= HERO FLOATING CIRCLES ================= */
 
 .hero-floating {
     position: relative;
@@ -182,17 +160,13 @@ body {
     border-radius: 50%;
     font-weight: 700;
     line-height: 1.4;
-    box-shadow:
-        0 15px 35px rgba(0, 0, 0, 0.09),
-        inset 0 0 0 8px rgba(255, 255, 255, 0.45);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09), inset 0 0 0 8px rgba(255, 255, 255, 0.45);
     border: 1px solid rgba(255, 255, 255, 0.9);
     transition: box-shadow 0.3s ease;
 }
 
 .float-bubble:hover {
-    box-shadow:
-        0 20px 45px rgba(0, 0, 0, 0.15),
-        inset 0 0 0 8px rgba(255, 255, 255, 0.6);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15), inset 0 0 0 8px rgba(255, 255, 255, 0.6);
 }
 
 .bubble-icon {
@@ -253,7 +227,6 @@ body {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-15px);
     }
@@ -263,7 +236,6 @@ body {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(17px);
     }
@@ -273,23 +245,16 @@ body {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-12px);
     }
 }
 
-
-/* ================= HELP SECTION ================= */
-
 .help-section {
     position: relative;
     overflow: hidden;
     padding: 85px 5% 100px;
-    background:
-        radial-gradient(circle at 5% 15%, rgba(181, 18, 24, 0.09), transparent 27%),
-        radial-gradient(circle at 95% 85%, rgba(23, 74, 139, 0.11), transparent 28%),
-        linear-gradient(135deg, #fff8f6, #f4f6ff 55%, #fffaf0);
+    background: radial-gradient(circle at 5% 15%, rgba(181, 18, 24, 0.09), transparent 27%), radial-gradient(circle at 95% 85%, rgba(23, 74, 139, 0.11), transparent 28%), linear-gradient(135deg, #fff8f6, #f4f6ff 55%, #fffaf0);
 }
 
 .help-section::before {
@@ -301,6 +266,7 @@ body {
     border-radius: 50%;
     top: 180px;
     left: -200px;
+    pointer-events: none;
 }
 
 .help-section::after {
@@ -308,10 +274,11 @@ body {
     position: absolute;
     width: 300px;
     height: 300px;
-    border: 1px solid rgba(23, 74, 139, 0.10);
+    border: 1px solid rgba(23, 74, 139, 0.1);
     border-radius: 50%;
     bottom: -150px;
     right: -100px;
+    pointer-events: none;
 }
 
 .help-section-container {
@@ -321,11 +288,8 @@ body {
     margin: auto;
 }
 
-
-/* SECTION HEADING */
-
 .help-section-heading {
-    max-width: 800px;
+    max-width: 980px;
     margin: 0 auto 55px;
     text-align: center;
 }
@@ -343,6 +307,7 @@ body {
 }
 
 .help-section-heading h2 span {
+    max-width: fit-content;
     background: linear-gradient(90deg, #b51218, #174a8b);
     -webkit-background-clip: text;
     background-clip: text;
@@ -357,9 +322,6 @@ body {
     line-height: 1.9;
 }
 
-
-/* HELP INTRO POINTS */
-
 .help-intro-points {
     display: flex;
     justify-content: center;
@@ -373,7 +335,7 @@ body {
     align-items: center;
     gap: 9px;
     padding: 12px 18px;
-    background: #ffffff;
+    background: #fff;
     border-radius: 10px;
     border: 1px solid #eee1e1;
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
@@ -404,9 +366,6 @@ body {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
 }
 
-
-/* ================= HELP LAYOUT ================= */
-
 .help-layout {
     width: 100%;
     display: grid;
@@ -414,9 +373,6 @@ body {
     align-items: center;
     gap: 20px;
 }
-
-
-/* ================= HELP FLOATING SIDES ================= */
 
 .help-floating-side {
     position: relative;
@@ -432,6 +388,7 @@ body {
     position: relative;
     width: 125px;
     height: 125px;
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -443,9 +400,7 @@ body {
     font-size: 12px;
     line-height: 1.4;
     border: 1px solid rgba(255, 255, 255, 0.9);
-    box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.07),
-        inset 0 0 0 6px rgba(255, 255, 255, 0.45);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07), inset 0 0 0 6px rgba(255, 255, 255, 0.45);
     transition: box-shadow 0.3s ease;
 }
 
@@ -460,9 +415,7 @@ body {
 }
 
 .side-bubble:hover {
-    box-shadow:
-        0 17px 35px rgba(0, 0, 0, 0.13),
-        inset 0 0 0 6px rgba(255, 255, 255, 0.65);
+    box-shadow: 0 17px 35px rgba(0, 0, 0, 0.13), inset 0 0 0 6px rgba(255, 255, 255, 0.65);
 }
 
 .help-left .side-bubble:nth-child(1) {
@@ -489,9 +442,6 @@ body {
     margin-left: 10px;
 }
 
-
-/* LEFT BUBBLE COLORS */
-
 .side-knowledge {
     color: #ad2832;
     background: linear-gradient(145deg, #ffe9e9, #ffd0d3);
@@ -509,9 +459,6 @@ body {
     background: linear-gradient(145deg, #fff5dc, #ffe7b1);
     animation: sideFloatThree 5.5s ease-in-out infinite;
 }
-
-
-/* RIGHT BUBBLE COLORS */
 
 .side-innovation {
     color: #98621b;
@@ -531,14 +478,10 @@ body {
     animation: sideFloatOne 5s ease-in-out infinite;
 }
 
-
-/* SIDE FLOATING ANIMATIONS */
-
 @keyframes sideFloatOne {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-13px);
     }
@@ -548,7 +491,6 @@ body {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(15px);
     }
@@ -558,14 +500,10 @@ body {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-10px);
     }
 }
-
-
-/* ================= HELP STRUCTURE ================= */
 
 .help-structure {
     position: relative;
@@ -573,15 +511,12 @@ body {
     max-width: 620px;
     margin: auto;
     padding: 25px 35px 30px;
-    background: #ffffff;
-    border: 1px solid #eeeeee;
+    background: #fff;
+    border: 1px solid #eee;
     border-radius: 15px;
     box-shadow: 0 20px 55px rgba(0, 0, 0, 0.09);
     overflow: hidden;
 }
-
-
-/* ROOF */
 
 .help-roof {
     position: relative;
@@ -591,19 +526,13 @@ body {
     justify-content: center;
     align-items: center;
     background: linear-gradient(135deg, #53647d, #34445e);
-    clip-path: polygon(
-        50% 0,
-        100% 58%,
-        100% 100%,
-        0 100%,
-        0 58%
-    );
-    transform-origin: center center;
+    clip-path: polygon(50% 0, 100% 58%, 100% 100%, 0 100%, 0 58%);
+    transform-origin: center;
 }
 
 .roof-text {
     text-align: center;
-    color: white;
+    color: #fff;
     padding-top: 35px;
 }
 
@@ -623,25 +552,20 @@ body {
     font-weight: 600;
 }
 
-
-/* FOUR PILLARS */
-
 .help-pillars {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
     padding: 0 18px;
     align-items: end;
 }
 
 .help-pillar {
+    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-
-
-/* PILLAR ICON */
 
 .pillar-icon {
     width: 100%;
@@ -649,14 +573,11 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: #fff;
     background: #777;
     border: 2px solid rgba(255, 255, 255, 0.7);
     font-size: 21px;
 }
-
-
-/* PILLAR BODY */
 
 .pillar-body {
     position: relative;
@@ -674,16 +595,13 @@ body {
     top: 50%;
     width: 175px;
     text-align: center;
-    color: white;
+    color: #fff;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.8px;
     white-space: nowrap;
     transform: translate(-50%, -50%) rotate(-90deg);
 }
-
-
-/* PILLAR COLORS */
 
 .academic .pillar-body,
 .academic .pillar-icon {
@@ -705,9 +623,6 @@ body {
     background: linear-gradient(180deg, #e6b95e, #bd872c);
 }
 
-
-/* COMMON BASE */
-
 .help-base {
     height: 19px;
     margin: 0 8px;
@@ -716,17 +631,11 @@ body {
     box-shadow: 0 6px 10px rgba(0, 0, 0, 0.12);
 }
 
-
-/* ================= INITIAL ANIMATION STATE ================= */
-
 .help-structure:not(.animate) .help-roof,
 .help-structure:not(.animate) .help-pillar,
 .help-structure:not(.animate) .help-base {
     opacity: 0;
 }
-
-
-/* ================= FLYING ANIMATION ================= */
 
 .help-structure.animate .help-roof {
     animation: roofFly 0.9s cubic-bezier(.18, .89, .32, 1.25) 0.1s both;
@@ -752,167 +661,124 @@ body {
     animation: baseFly 0.65s cubic-bezier(.2, .8, .2, 1) 2.95s both;
 }
 
-
-/* ROOF KEYFRAME */
-
 @keyframes roofFly {
     0% {
         opacity: 0;
         transform: translateY(-220px) rotate(-8deg) scale(0.75);
     }
-
     65% {
         opacity: 1;
         transform: translateY(12px) rotate(2deg) scale(1.04);
     }
-
     85% {
         transform: translateY(-5px) rotate(-1deg) scale(0.99);
     }
-
     100% {
         opacity: 1;
         transform: translateY(0) rotate(0) scale(1);
     }
 }
 
-
-/* LEFT FLY */
-
 @keyframes flyFromLeft {
     0% {
         opacity: 0;
         transform: translate(-220px, -100px) rotate(-25deg) scale(0.65);
     }
-
     65% {
         opacity: 1;
         transform: translate(12px, 8px) rotate(5deg) scale(1.08);
     }
-
     85% {
         transform: translate(-4px, -3px) rotate(-2deg) scale(0.98);
     }
-
     100% {
         opacity: 1;
         transform: translate(0, 0) rotate(0) scale(1);
     }
 }
-
-
-/* RIGHT FLY */
 
 @keyframes flyFromRight {
     0% {
         opacity: 0;
         transform: translate(220px, -100px) rotate(25deg) scale(0.65);
     }
-
     65% {
         opacity: 1;
         transform: translate(-12px, 8px) rotate(-5deg) scale(1.08);
     }
-
     85% {
         transform: translate(4px, -3px) rotate(2deg) scale(0.98);
     }
-
     100% {
         opacity: 1;
         transform: translate(0, 0) rotate(0) scale(1);
     }
 }
-
-
-/* BOTTOM LEFT FLY */
 
 @keyframes flyFromBottomLeft {
     0% {
         opacity: 0;
         transform: translate(-150px, 220px) rotate(-30deg) scale(0.6);
     }
-
     65% {
         opacity: 1;
         transform: translate(10px, -10px) rotate(5deg) scale(1.08);
     }
-
     85% {
         transform: translate(-3px, 4px) rotate(-2deg) scale(0.98);
     }
-
     100% {
         opacity: 1;
         transform: translate(0, 0) rotate(0) scale(1);
     }
 }
-
-
-/* BOTTOM RIGHT FLY */
 
 @keyframes flyFromBottomRight {
     0% {
         opacity: 0;
         transform: translate(150px, 220px) rotate(30deg) scale(0.6);
     }
-
     65% {
         opacity: 1;
         transform: translate(-10px, -10px) rotate(-5deg) scale(1.08);
     }
-
     85% {
         transform: translate(3px, 4px) rotate(2deg) scale(0.98);
     }
-
     100% {
         opacity: 1;
         transform: translate(0, 0) rotate(0) scale(1);
     }
 }
 
-
-/* BASE FLY */
-
 @keyframes baseFly {
     0% {
         opacity: 0;
         transform: translateY(80px) scaleX(0.4);
     }
-
     70% {
         opacity: 1;
         transform: translateY(-5px) scaleX(1.05);
     }
-
     100% {
         opacity: 1;
         transform: translateY(0) scaleX(1);
     }
 }
 
-
-/* ================= PLACEMENT DETAILS ================= */
-
 .placement-details {
     padding: 90px 6%;
-    background:
-        radial-gradient(circle at 5% 90%, rgba(181, 18, 24, 0.05), transparent 25%),
-        #fff;
+    background: radial-gradient(circle at 5% 90%, rgba(181, 18, 24, 0.05), transparent 25%), #fff;
 }
 
 .placement-details-container {
     max-width: 1200px;
     margin: auto;
     display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: center;
     gap: 75px;
 }
-
-
-/* PLACEMENT IMAGE */
 
 .placement-image {
     position: relative;
@@ -927,7 +793,7 @@ body {
     height: 85%;
     top: -15px;
     left: -15px;
-    border: 3px solid var(--primary);
+    border: 3px solid var(--placement-primary);
     border-radius: 12px;
     opacity: 0.25;
 }
@@ -936,6 +802,7 @@ body {
     position: relative;
     width: 100%;
     height: 100%;
+    display: block;
     object-fit: contain;
     border-radius: 12px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
@@ -946,8 +813,8 @@ body {
     bottom: 20px;
     left: 20px;
     padding: 13px 18px;
-    background: white;
-    color: var(--primary);
+    background: #fff;
+    color: var(--placement-primary);
     border-radius: 6px;
     font-size: 13px;
     font-weight: 700;
@@ -958,14 +825,11 @@ body {
     margin-right: 8px;
 }
 
-
-/* PLACEMENT TEXT */
-
 .section-tag {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: var(--primary);
+    color: var(--placement-primary);
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 1.5px;
@@ -981,7 +845,7 @@ body {
 }
 
 .placement-text h2 span {
-    color: var(--primary);
+    color: var(--placement-primary);
 }
 
 .placement-text > p {
@@ -990,9 +854,6 @@ body {
     line-height: 1.9;
     margin-bottom: 15px;
 }
-
-
-/* PLACEMENT FEATURES */
 
 .placement-features {
     display: grid;
@@ -1013,14 +874,14 @@ body {
     display: grid;
     place-items: center;
     background: #ffe8e9;
-    color: var(--primary);
+    color: var(--placement-primary);
     border-radius: 9px;
     font-size: 18px;
 }
 
 .feature-item:nth-child(2) > i {
     background: #e9efff;
-    color: var(--blue);
+    color: var(--placement-blue);
 }
 
 .feature-item:nth-child(3) > i {
@@ -1039,120 +900,58 @@ body {
     color: #888;
 }
 
-
-/* ================= RESPONSIVE ================= */
-
 @media (max-width: 1100px) {
+    .placement-hero {
+        padding: 75px 5%;
+    }
 
     .hero-container {
-        grid-template-columns: 1.1fr 0.9fr;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
         gap: 15px;
     }
 
-    .hero-floating {
-        transform: scale(0.9);
-    }
-
-    .help-layout {
-        grid-template-columns: minmax(115px, 1fr) minmax(0, 550px) minmax(115px, 1fr);
-        gap: 10px;
-    }
-
-    .side-bubble {
-        width: 110px;
-        height: 110px;
-        font-size: 11px;
-    }
-
-    .help-structure {
-        padding: 22px 22px 27px;
-    }
-}
-
-
-/* TABLET */
-
-@media (max-width: 850px) {
-
-    .placement-hero {
-        padding: 65px 5%;
-    }
-
-    .hero-container {
-        grid-template-columns: 1fr 0.8fr;
-        gap: 5px;
-    }
-
     .hero-content h1 {
-        font-size: 43px;
-    }
-
-    .hero-content > p {
-        font-size: 14px;
+        font-size: clamp(38px, 4.5vw, 52px);
     }
 
     .hero-floating {
-        transform: scale(0.78);
-        transform-origin: center center;
-        margin-left: -20px;
-    }
-
-    .help-section {
-        padding: 70px 4% 80px;
+        max-width: 420px;
+        transform: scale(0.9);
+        transform-origin: center;
     }
 
     .help-layout {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .help-structure {
-        grid-row: 1;
-        max-width: 600px;
-    }
-
-    .help-floating-side {
-        height: auto;
-        flex-direction: row;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 18px;
-    }
-
-    .help-left {
-        grid-row: 2;
-    }
-
-    .help-right {
-        grid-row: 3;
-    }
-
-    .help-left .side-bubble,
-    .help-right .side-bubble {
-        margin: 0;
+        grid-template-columns: minmax(100px, 1fr) minmax(0, 550px) minmax(100px, 1fr);
+        gap: 10px;
     }
 
     .side-bubble {
         width: 105px;
         height: 105px;
+        font-size: 11px;
+    }
+
+    .help-structure {
+        padding: 22px 20px 27px;
+    }
+
+    .help-pillars {
+        gap: 9px;
+        padding: 0 12px;
     }
 
     .placement-details-container {
-        gap: 45px;
+        gap: 40px;
     }
 
     .placement-image {
-        height: 390px;
+        height: 400px;
     }
 }
 
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
+@media (max-width: 850px) {
     .placement-hero {
-        padding: 50px 6% 55px;
+        padding: 65px 5%;
     }
 
     .hero-container {
@@ -1161,70 +960,161 @@ body {
     }
 
     .hero-content {
-        max-width: 100%;
+        max-width: 750px;
+        margin: auto;
+        text-align: center;
     }
 
     .hero-content h1 {
-        font-size: 39px;
+        font-size: 46px;
     }
 
     .hero-content > p {
-        font-size: 14px;
-        line-height: 1.8;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-note,
+    .hero-bottom-text {
+        justify-content: center;
     }
 
     .hero-floating {
         width: 100%;
-        max-width: 380px;
-        height: 300px;
+        max-width: 450px;
+        height: 350px;
         transform: none;
         margin: 0 auto;
     }
 
-    .bubble-quality {
-        width: 145px;
-        height: 145px;
-        left: 15px;
-        top: 5px;
+    .help-section {
+        padding: 70px 5% 80px;
     }
 
-    .bubble-skills {
-        width: 155px;
-        height: 155px;
-        right: 5px;
-        top: 110px;
+    .help-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
     }
 
-    .bubble-career {
-        width: 120px;
-        height: 120px;
-        left: 30px;
-        bottom: 0;
+    .help-structure {
+        order: 1;
+        width: 100%;
+        max-width: 620px;
     }
 
-    .bubble-icon {
-        width: 43px;
-        height: 43px;
-        font-size: 20px;
+    .help-floating-side {
+        display: none;
     }
 
-    .float-bubble span {
-        font-size: 12px;
+    .placement-details {
+        padding: 70px 5%;
     }
 
-    .bubble-career .bubble-icon {
-        width: 36px;
-        height: 36px;
-        font-size: 17px;
+    .placement-details-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
     }
 
-    .bubble-career span {
+    .placement-image {
+        height: 350px;
+    }
+
+    .placement-text h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .placement-hero {
+        padding: 50px 5% 45px;
+    }
+
+    .hero-container {
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 37px;
+        line-height: 1.2;
+    }
+
+    .hero-tag {
         font-size: 10px;
+        padding: 9px 14px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 23px;
+    }
+
+    .hero-btn {
+        padding: 13px 20px;
+        font-size: 13px;
+    }
+
+    .hero-note {
+        font-size: 12px;
+        margin-top: 20px;
     }
 
     .hero-bottom-text {
         font-size: 11px;
         line-height: 1.6;
+        margin-top: 18px;
+    }
+
+    .hero-floating {
+        max-width: 350px;
+        height: 275px;
+    }
+
+    .bubble-quality {
+        width: 130px;
+        height: 130px;
+        top: 5px;
+        left: 5px;
+    }
+
+    .bubble-skills {
+        width: 145px;
+        height: 145px;
+        top: 95px;
+        right: 0;
+    }
+
+    .bubble-career {
+        width: 110px;
+        height: 110px;
+        bottom: 0;
+        left: 25px;
+    }
+
+    .bubble-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .float-bubble {
+        gap: 7px;
+    }
+
+    .float-bubble span {
+        font-size: 11px;
+    }
+
+    .bubble-career .bubble-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .bubble-career span {
+        font-size: 10px;
     }
 
     .help-section {
@@ -1232,7 +1122,7 @@ body {
     }
 
     .help-section-heading {
-        margin-bottom: 35px;
+        margin-bottom: 30px;
     }
 
     .help-section-heading h2 {
@@ -1241,11 +1131,12 @@ body {
 
     .help-section-heading > p {
         font-size: 13px;
+        line-height: 1.8;
     }
 
     .help-intro-points {
         gap: 9px;
-        margin: 20px 0 28px;
+        margin: 22px 0 25px;
     }
 
     .help-intro-points div {
@@ -1258,24 +1149,7 @@ body {
     }
 
     .help-layout {
-        gap: 20px;
-    }
-
-    .help-floating-side {
-        gap: 12px;
-    }
-
-    .side-bubble {
-        width: 95px;
-        height: 95px;
-        gap: 6px;
-        font-size: 10px;
-    }
-
-    .side-bubble i {
-        width: 30px;
-        height: 30px;
-        font-size: 14px;
+        gap: 0;
     }
 
     .help-structure {
@@ -1284,15 +1158,15 @@ body {
     }
 
     .help-roof {
-        height: 125px;
+        height: 120px;
     }
 
     .roof-text {
-        padding-top: 27px;
+        padding-top: 25px;
     }
 
     .roof-text h2 {
-        font-size: 18px;
+        font-size: 19px;
     }
 
     .roof-text h3 {
@@ -1304,128 +1178,220 @@ body {
     }
 
     .help-pillars {
-        gap: 6px;
-        padding: 0 7px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 5px;
+        padding: 0 5px;
     }
 
     .pillar-icon {
-        height: 40px;
+        height: 42px;
         font-size: 15px;
     }
 
     .pillar-body {
-        height: 145px;
+        height: 140px;
     }
 
     .pillar-label {
-        font-size: 10px;
-        width: 135px;
+        width: 125px;
+        font-size: 9px;
+        letter-spacing: 0.4px;
     }
 
     .help-base {
-        height: 14px;
+        height: 13px;
+        margin: 0 5px;
     }
 
     .placement-details {
-        padding: 50px 5%;
+        padding: 55px 5%;
     }
 
     .placement-details-container {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 35px;
     }
 
     .placement-image {
-        height: 270px;
+        width: 100%;
+        height: 280px;
+    }
+
+    .placement-image::before {
+        top: -9px;
+        left: -9px;
+    }
+
+    .image-label {
+        bottom: 12px;
+        left: 12px;
+        padding: 10px 13px;
+        font-size: 11px;
     }
 
     .placement-text h2 {
-        font-size: 29px;
+        font-size: 28px;
     }
 
     .placement-text > p {
         font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .placement-features {
+        gap: 15px;
+        margin-top: 23px;
+    }
+
+    .feature-item {
+        gap: 12px;
+    }
+
+    .feature-item > i {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
     }
 }
 
-
-/* SMALL MOBILE */
-
 @media (max-width: 380px) {
+    .placement-hero {
+        padding: 45px 4% 40px;
+    }
 
     .hero-content h1 {
-        font-size: 34px;
+        font-size: 33px;
+    }
+
+    .hero-content > p {
+        font-size: 12px;
     }
 
     .hero-floating {
-        height: 270px;
+        max-width: 310px;
+        height: 255px;
     }
 
     .bubble-quality {
-        width: 130px;
-        height: 130px;
+        width: 115px;
+        height: 115px;
     }
 
     .bubble-skills {
-        width: 140px;
-        height: 140px;
-        top: 100px;
+        width: 130px;
+        height: 130px;
+        top: 90px;
     }
 
     .bubble-career {
-        width: 110px;
-        height: 110px;
+        width: 100px;
+        height: 100px;
+    }
+
+    .bubble-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .float-bubble span {
+        font-size: 10px;
+    }
+
+    .help-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .help-intro-points {
+        gap: 7px;
+    }
+
+    .help-intro-points div {
+        padding: 9px 10px;
+        font-size: 10px;
     }
 
     .help-structure {
-        padding: 12px 7px 17px;
+        padding: 12px 6px 17px;
+    }
+
+    .help-roof {
+        height: 105px;
+    }
+
+    .roof-text {
+        padding-top: 22px;
+    }
+
+    .roof-text h2 {
+        font-size: 17px;
+    }
+
+    .roof-text h3 {
+        font-size: 14px;
+    }
+
+    .roof-text p {
+        font-size: 10px;
     }
 
     .help-pillars {
         gap: 4px;
-        padding: 0 5px;
+        padding: 0 3px;
+    }
+
+    .pillar-icon {
+        height: 37px;
+        font-size: 13px;
     }
 
     .pillar-body {
-        height: 130px;
+        height: 125px;
     }
 
     .pillar-label {
-        font-size: 9px;
-        width: 120px;
+        width: 112px;
+        font-size: 8px;
+        letter-spacing: 0;
     }
 
-    .side-bubble {
-        width: 85px;
-        height: 85px;
-        font-size: 9px;
+    .help-base {
+        height: 11px;
     }
 
-    .side-bubble i {
-        width: 27px;
-        height: 27px;
-        font-size: 12px;
+    .placement-image {
+        height: 240px;
+    }
+
+    .placement-text h2 {
+        font-size: 25px;
+    }
+
+    .section-tag {
+        font-size: 10px;
     }
 }
 
-
-/* REDUCED MOTION */
-
 @media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
+    .placement-hero *,
+    .help-section *,
+    .placement-details *,
+    .placement-hero *::before,
+    .help-section *::before,
+    .placement-details *::before,
+    .placement-hero *::after,
+    .help-section *::after,
+    .placement-details *::after {
+        animation: none !important;
+        transition: none !important;
         scroll-behavior: auto !important;
     }
 
     .help-structure .help-roof,
     .help-structure .help-pillar,
     .help-structure .help-base {
-        opacity: 1;
-        transform: none;
+        opacity: 1 !important;
+        transform: none !important;
         animation: none !important;
     }
 }

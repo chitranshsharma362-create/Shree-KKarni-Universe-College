@@ -9,7 +9,7 @@
 }
 
 .student-hero {
-    min-height: 510px;
+    min-height: 540px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -18,20 +18,19 @@
     isolation: isolate;
 }
 
-/* Four Images */
-
 .student-hero-gallery {
     position: absolute;
     inset: 0;
     z-index: -2;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     overflow: hidden;
 }
 
 .student-hero-photo {
     width: 100%;
     height: 100%;
+    min-width: 0;
     overflow: hidden;
     position: relative;
 }
@@ -51,27 +50,12 @@
     transform: scale(1.12);
 }
 
-@media (max-width: 550px) {
-    .student-hero-gallery {
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(2, 1fr);
-    }
-}
-/* Dark Overlay */
-
 .student-hero-overlay {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(
-        115deg,
-        rgba(46, 42, 42, 0.295),
-        rgba(54, 55, 56, 0.288),
-        rgba(36, 12, 17, 0.329)
-    );
+    /* background: linear-gradient(115deg, rgba(46, 42, 42, 0.295), rgba(54, 55, 56, 0.288), rgba(36, 12, 17, 0.329)); */
 }
-
-/* Decorative Circle */
 
 .student-hero::after {
     content: "";
@@ -84,8 +68,6 @@
     border-radius: 50%;
     pointer-events: none;
 }
-
-/* Hero Content */
 
 .student-hero-content {
     position: relative;
@@ -108,7 +90,7 @@
 }
 
 .student-eyebrow {
-    color: #ffffff;
+    color: #fff;
     padding: 9px 17px;
     border: 1px solid rgba(255, 255, 255, 0.4);
     border-radius: 30px;
@@ -118,16 +100,16 @@
 }
 
 .student-hero-content h1 {
+    max-width: 750px;
     font-size: clamp(42px, 5.5vw, 68px);
     line-height: 1.12;
     font-weight: 800;
     margin-bottom: 22px;
-    max-width: 750px;
     color: #fff;
 }
 
 .student-hero-content h1 span {
-    color: #ffb8ba;
+    color: #a91f23;
 }
 
 .student-hero-content > p {
@@ -137,8 +119,6 @@
     line-height: 1.8;
     margin-bottom: 30px;
 }
-
-/* Primary Button */
 
 .student-primary-btn,
 .student-outline-btn {
@@ -175,14 +155,11 @@
     transform: translateY(4px);
 }
 
-/* Hero Animation */
-
 @keyframes studentFadeUp {
     from {
         opacity: 0;
         transform: translateY(25px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
@@ -230,8 +207,9 @@
 
 .student-subheading {
     display: flex;
-    align-items: end;
+    align-items: flex-end;
     justify-content: space-between;
+    gap: 20px;
     margin-bottom: 25px;
 }
 
@@ -255,6 +233,7 @@
 
 .testimonial-card {
     position: relative;
+    min-width: 0;
     padding: 30px 26px;
     background: #fff;
     border: 1px solid #ececf1;
@@ -295,12 +274,13 @@
     gap: 13px;
     padding-top: 20px;
     margin-top: 18px;
-    border-top: 1px solid #eeeeee;
+    border-top: 1px solid #eee;
 }
 
 .testimonial-avatar {
     width: 44px;
     height: 44px;
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -342,6 +322,7 @@
 }
 
 .alumni-card {
+    min-width: 0;
     text-align: center;
     padding: 25px 12px;
     background: var(--student-light);
@@ -396,12 +377,13 @@
 
 .finance-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
     align-items: stretch;
 }
 
 .finance-card {
+    min-width: 0;
     padding: 35px;
     background: #fff;
     border: 1px solid #e9eaf0;
@@ -450,6 +432,7 @@
 .finance-card ul {
     list-style: none;
     margin: 23px 0;
+    padding: 0;
 }
 
 .finance-card ul li {
@@ -463,6 +446,7 @@
 }
 
 .finance-card ul li i {
+    flex-shrink: 0;
     color: #21945b;
     margin-top: 3px;
 }
@@ -479,7 +463,7 @@
     align-items: flex-start;
     gap: 15px;
     padding: 18px 0;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 1px solid #eee;
 }
 
 .loan-feature > i {
@@ -510,6 +494,7 @@
 .finance-btn {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
     margin-top: 25px;
     padding: 13px 20px;
@@ -538,6 +523,7 @@
 }
 
 .facility-card {
+    min-width: 0;
     overflow: hidden;
     background: #fff;
     border: 1px solid #e9eaf0;
@@ -632,6 +618,7 @@
     height: 280px;
     border: 45px solid rgba(255, 255, 255, 0.07);
     border-radius: 50%;
+    pointer-events: none;
 }
 
 .student-cta-section::before {
@@ -751,6 +738,10 @@
     .student-alumni-block {
         margin-top: 55px;
     }
+
+    .testimonial-card > p {
+        min-height: auto;
+    }
 }
 
 @media (max-width: 550px) {
@@ -763,11 +754,12 @@
     }
 
     .student-hero-gallery {
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(2, minmax(0, 1fr));
     }
 
     .student-hero-content {
+        width: 90%;
         padding: 65px 0;
     }
 
@@ -779,8 +771,20 @@
         font-size: 14px;
     }
 
+    .student-hero::after {
+        width: 260px;
+        height: 260px;
+        right: -100px;
+        bottom: -150px;
+        border-width: 45px;
+    }
+
     .student-section-heading h2 {
         font-size: 29px;
+    }
+
+    .student-section-heading > p {
+        font-size: 14px;
     }
 
     .student-subheading {
@@ -800,12 +804,21 @@
         grid-column: auto;
     }
 
+    .testimonial-card {
+        padding: 25px 22px;
+    }
+
     .testimonial-card > p {
         min-height: auto;
     }
 
     .alumni-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .alumni-card {
+        padding: 22px 10px;
     }
 
     .alumni-heading-note {
@@ -814,6 +827,7 @@
 
     .facilities-grid {
         grid-template-columns: 1fr;
+        gap: 18px;
     }
 
     .facility-image {
@@ -855,11 +869,16 @@
     .student-stories-section *,
     .student-finance-section *,
     .student-facilities-section *,
-    .student-cta-section * {
+    .student-cta-section *,
+    .student-primary-btn,
+    .student-primary-btn i,
+    .finance-btn {
         transition: none !important;
+        animation: none !important;
     }
 
     .student-hero-content {
         animation: none;
     }
 }
+

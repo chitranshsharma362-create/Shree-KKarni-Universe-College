@@ -134,3 +134,25 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+
+// About Page international SKUC images
+document.addEventListener("DOMContentLoaded", function () {
+    const slides = document.querySelectorAll(".international-slide");
+
+    if (slides.length < 2) return;
+
+    let currentIndex = 0;
+
+    slides.forEach((slide, index) => {
+        slide.classList.toggle("active", index === 0);
+    });
+
+    setInterval(() => {
+        slides[currentIndex].classList.remove("active");
+
+        currentIndex = (currentIndex + 1) % slides.length;
+
+        slides[currentIndex].classList.add("active");
+    }, 4000);
+});

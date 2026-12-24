@@ -194,13 +194,13 @@ body {
 
 .news-gallery {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 25px;
 }
 
 .news-card {
     position: relative;
-    height: 390px;
+    height: 290px;
     padding: 12px;
     background: white;
     border: 1px solid var(--news-border);

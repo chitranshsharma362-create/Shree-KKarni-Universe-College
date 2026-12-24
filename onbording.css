@@ -1,0 +1,336 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+    font-family: Georgia, "Times New Roman", serif;
+    overflow: hidden;
+} */
+
+.intro-screen {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffffff, #fff4f4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.intro-screen::before,
+.intro-screen::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 9px;
+    background: linear-gradient(90deg, #850d13, #b51218);
+}
+
+.intro-screen::before {
+    top: 0;
+}
+
+.intro-screen::after {
+    bottom: 0;
+}
+
+.intro-background-circle {
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 1px solid rgba(181, 18, 24, 0.10);
+    border-radius: 50%;
+    animation: backgroundRotate 15s linear infinite;
+}
+
+.intro-content {
+    width: 100%;
+    max-width: 900px;
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* GLOBE STAGE */
+
+.globe-stage {
+    width: 210px;
+    height: 170px;
+    margin: 0 auto 25px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: globeReveal 1.5s ease forwards;
+}
+
+.college-logo {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+    position: relative;
+    z-index: 2;
+    animation: eagleEntry 1.3s ease 1.5s both;
+}
+
+.globe-ring {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border: 2px solid rgba(181, 18, 24, 0.15);
+    border-radius: 50%;
+    animation: globeRotate 4s linear infinite;
+}
+
+/* COLLEGE NAME */
+
+.college-heading {
+    opacity: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    animation: headingReveal 1s ease 2.4s forwards;
+}
+
+.welcome-label {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 7px;
+    color: #850d13;
+    margin-bottom: 18px;
+}
+
+.college-heading h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.2;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #0d085c;
+}
+
+.college-heading h1 span {
+    display: block;
+    color: #b51218;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.heading-line {
+    width: 90px;
+    height: 3px;
+    background: #b51218;
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 25px auto;
+    transform: scaleX(0);
+    animation: lineReveal 0.8s ease 3.1s forwards;
+}
+
+.college-heading p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #55545b;
+}
+
+/* LOADING */
+
+.intro-loading {
+    width: 180px;
+    height: 4px;
+    background: #efdada;
+    margin: 45px auto 15px;
+    border-radius: 20px;
+    overflow: hidden;
+    opacity: 0;
+    animation: fadeIn 0.5s ease 3s forwards;
+}
+
+.loading-line {
+    height: 100%;
+    width: 0;
+    background: #b51218;
+    animation: loading 5s linear forwards;
+}
+
+.location-text {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: #777;
+    opacity: 0;
+    animation: fadeIn 0.7s ease 3s forwards;
+}
+
+.intro-footer {
+    position: absolute;
+    bottom: 30px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #850d13;
+    opacity: 0;
+    animation: fadeIn 1s ease 3s forwards;
+}
+
+/* ANIMATIONS */
+
+@keyframes globeReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+        clip-path: circle(0%);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+        clip-path: circle(100%);
+    }
+}
+
+@keyframes eagleEntry {
+    from {
+        opacity: 0;
+        transform: translate(-130px, -80px) scale(0.65);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+@keyframes headingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes lineReveal {
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@keyframes globeRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes backgroundRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes loading {
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .intro-content {
+        padding: 20px 15px;
+    }
+
+    .globe-stage {
+        width: 180px;
+        height: 150px;
+    }
+
+    .college-logo {
+        width: 175px;
+    }
+
+    .globe-ring {
+        width: 130px;
+        height: 130px;
+    }
+
+    .welcome-label {
+        font-size: 10px;
+        letter-spacing: 5px;
+    }
+
+    .college-heading h1 {
+        font-size: clamp(30px, 8vw, 42px);
+    }
+
+    .college-heading p {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+    }
+
+    .intro-background-circle {
+        width: 350px;
+        height: 350px;
+    }
+
+    .intro-footer {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .intro-background-circle,
+    .globe-ring {
+        animation: none;
+    }
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+#collegeIntro {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    z-index: 999999;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#collegeIntro.intro-hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}

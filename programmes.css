@@ -15,12 +15,8 @@
     margin: auto;
 }
 
-/* =====================================
-   PROGRAMMES HERO
-===================================== */
-
 .programmes-hero {
-    min-height: 430px;
+    min-height: 540px;
     position: relative;
     display: flex;
     align-items: center;
@@ -64,19 +60,14 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(
-        90deg,
-        rgba(20, 15, 15, 0.55),
-        rgba(20, 15, 15, 0.35),
-        rgba(20, 15, 15, 0.55)
-    );
+    /* background: linear-gradient(90deg, rgba(20,15,15,0.55), rgba(20,15,15,0.35), rgba(20,15,15,0.55)); */
 }
 
 .programmes-hero::before,
 .programmes-hero::after {
     content: "";
     position: absolute;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255,255,255,0.12);
     border-radius: 50%;
     pointer-events: none;
 }
@@ -161,10 +152,6 @@
     font-size: 10px;
     color: #ccc;
 }
-
-/* =====================================
-   PROGRAMME INTRO
-===================================== */
 
 .programme-intro {
     padding: 85px 0;
@@ -252,10 +239,6 @@
     color: var(--programme-muted);
     font-size: 13px;
 }
-
-/* =====================================
-   SEARCH AND FILTER
-===================================== */
 
 .programme-search-section {
     padding: 75px 0 55px;
@@ -354,10 +337,6 @@
     border-color: var(--programme-primary);
 }
 
-/* =====================================
-   PROGRAMME LIST
-===================================== */
-
 .programme-list-section {
     padding: 85px 0;
     background: #fff;
@@ -397,10 +376,6 @@
     font-weight: 800;
     letter-spacing: 1px;
 }
-
-/* =====================================
-   PROGRAMME SLIDER
-===================================== */
 
 .programme-slider-wrapper {
     position: relative;
@@ -463,10 +438,6 @@
     min-width: 0;
     scroll-snap-align: start;
 }
-
-/* =====================================
-   PROGRAMME CARDS
-===================================== */
 
 .programme-card {
     background: #fff;
@@ -604,10 +575,6 @@
     transform: translateX(5px);
 }
 
-/* =====================================
-   WHY SKUC
-===================================== */
-
 .why-skuc-section {
     padding: 90px 0;
     background: #fff;
@@ -683,10 +650,6 @@
     line-height: 1.8;
 }
 
-/* =====================================
-   ADMISSION STEPS
-===================================== */
-
 .programme-admission-section {
     padding: 90px 0;
     background: var(--programme-bg);
@@ -746,10 +709,6 @@
     font-size: 13px;
     line-height: 1.8;
 }
-
-/* =====================================
-   CALL TO ACTION
-===================================== */
 
 .programme-cta {
     position: relative;
@@ -851,10 +810,6 @@
     color: var(--programme-primary);
 }
 
-/* =====================================
-   COMPACT PROGRAMME MODAL
-===================================== */
-
 .programme-modal {
     position: fixed;
     inset: 0;
@@ -863,7 +818,7 @@
     align-items: center;
     justify-content: center;
     padding: 18px;
-    background: rgba(15, 20, 35, 0.72);
+    background: rgba(15,20,35,0.72);
     backdrop-filter: blur(5px);
 }
 
@@ -930,8 +885,6 @@
     padding: 24px 28px 26px;
     color: var(--programme-text);
 }
-
-/* Information Boxes */
 
 .programme-detail-info {
     display: grid;
@@ -1002,8 +955,6 @@
     margin: 13px 0 17px;
 }
 
-/* Official Details Button */
-
 .programme-official-link {
     display: inline-flex;
     align-items: center;
@@ -1031,10 +982,6 @@
     margin-top: 12px;
 }
 
-/* =====================================
-   PROGRAMME MODAL FOOTER BUTTONS
-===================================== */
-
 .programme-modal-footer {
     display: flex;
     align-items: center;
@@ -1045,7 +992,6 @@
     background: #fff;
 }
 
-/* Apply Now Button */
 .modal-apply-btn {
     display: inline-flex;
     align-items: center;
@@ -1069,14 +1015,13 @@
 .modal-apply-btn:hover {
     background: #850d13;
     transform: translateY(-2px);
-    box-shadow: 0 5px 14px rgba(181, 18, 24, 0.2);
+    box-shadow: 0 5px 14px rgba(181,18,24,0.2);
 }
 
 .modal-apply-btn:hover i {
     transform: translateX(4px);
 }
 
-/* Close Button */
 .modal-close-btn {
     padding: 11px 24px;
     border: 1px solid #d7dce4;
@@ -1095,24 +1040,6 @@
     color: #b51218;
 }
 
-/* Mobile Responsive */
-@media (max-width: 480px) {
-    .programme-modal-footer {
-        padding: 14px 16px 18px;
-        gap: 10px;
-    }
-
-    .modal-apply-btn,
-    .modal-close-btn {
-        padding: 10px 16px;
-        font-size: 13px;
-    }
-}
-
-/* =====================================
-   ANIMATIONS
-===================================== */
-
 @keyframes programmeFadeUp {
     from {
         opacity: 0;
@@ -1125,47 +1052,42 @@
 }
 
 @keyframes programmeModalFade {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
 }
 
 @keyframes programmeModalUp {
     from {
         opacity: 0;
-        transform: translateY(20px) scale(0.98);
+        transform: translateY(25px);
     }
     to {
         opacity: 1;
-        transform: translateY(0) scale(1);
+        transform: translateY(0);
     }
 }
 
-
-/* =====================================
-   TABLET RESPONSIVE
-===================================== */
-
 @media (max-width: 1000px) {
-
     .programme-slider {
-        gap: 28px;
+        gap: 24px;
     }
 
     .programme-slider .programme-card {
-        flex: 0 0 calc((100% - 28px) / 2);
+        flex: 0 0 calc((100% - 24px) / 2);
     }
 
-    .why-skuc-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
+    .why-skuc-grid,
     .admission-steps {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .programme-filter-area {
-        align-items: stretch;
         flex-direction: column;
+        align-items: stretch;
     }
 
     .programme-search-box {
@@ -1173,14 +1095,13 @@
     }
 }
 
-/* =====================================
-   MOBILE RESPONSIVE
-===================================== */
-
 @media (max-width: 768px) {
-
     .programme-container {
         width: 90%;
+    }
+
+    .programme-search-section {
+        display: none !important;
     }
 
     .programmes-hero {
@@ -1188,30 +1109,25 @@
     }
 
     .programme-intro {
-        padding: 65px 0;
+        padding: 60px 0;
     }
 
     .programme-intro .programme-container {
         grid-template-columns: 1fr;
-        gap: 35px;
+        gap: 30px;
     }
 
-    .programme-search-section,
     .programme-list-section,
     .why-skuc-section,
     .programme-admission-section {
-        padding: 65px 0;
-    }
-
-    .programme-search-heading {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 12px;
+        padding: 60px 0;
     }
 
     .programme-section-heading {
         align-items: flex-start;
         flex-direction: column;
+        gap: 15px;
+        margin-bottom: 28px;
     }
 
     .programme-slider {
@@ -1227,20 +1143,31 @@
     }
 
     .programme-card-content {
-        padding: 25px 18px 20px;
+        padding: 25px 17px 20px;
     }
 
     .programme-card-content h3 {
         font-size: 17px;
+        min-height: 50px;
+    }
+
+    .programme-card-content > p {
+        min-height: 75px;
     }
 
     .programme-card-footer {
-        align-items: flex-start;
-        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .why-skuc-grid,
+    .admission-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
     }
 
     .why-skuc-card {
-        padding: 28px 17px;
+        padding: 25px 15px;
     }
 
     .programme-modal-content {
@@ -1248,11 +1175,10 @@
     }
 }
 
-/* =====================================
-   SMALL MOBILE
-===================================== */
-
 @media (max-width: 550px) {
+    .programme-container {
+        width: 92%;
+    }
 
     .programmes-hero {
         min-height: 350px;
@@ -1264,7 +1190,7 @@
     }
 
     .programmes-hero-content {
-        padding: 55px 20px;
+        padding: 50px 15px;
     }
 
     .programmes-hero-tag {
@@ -1274,6 +1200,18 @@
 
     .programmes-hero-content > p {
         font-size: 14px;
+    }
+
+    .programme-intro {
+        padding: 50px 0;
+    }
+
+    .programme-intro-stats {
+        gap: 10px;
+    }
+
+    .programme-stat {
+        padding: 20px 10px;
     }
 
     .programme-slider {
@@ -1297,28 +1235,32 @@
         height: 220px;
     }
 
+    .programme-card-content {
+        padding: 25px 20px 20px;
+    }
+
     .programme-card-content h3,
     .programme-card-content > p {
         min-height: auto;
     }
 
+    .programme-card-footer {
+        align-items: center;
+        flex-direction: row;
+    }
+
     .why-skuc-grid,
     .admission-steps {
         grid-template-columns: 1fr;
-        gap: 16px;
+        gap: 15px;
     }
 
-    .programme-filter-buttons {
-        display: grid;
-        grid-template-columns: 1fr;
-    }
-
-    .programme-filter {
-        width: 100%;
+    .programme-category-label {
+        white-space: normal;
     }
 
     .programme-cta {
-        padding: 65px 20px;
+        padding: 60px 18px;
     }
 
     .programme-cta-buttons {
@@ -1329,10 +1271,8 @@
         width: 100%;
     }
 
-    /* Compact Mobile Modal */
-
     .programme-modal {
-        padding: 12px;
+        padding: 10px;
     }
 
     .programme-modal-content {
@@ -1341,7 +1281,7 @@
     }
 
     .programme-modal-header {
-        padding: 25px 20px 19px;
+        padding: 24px 18px 18px;
     }
 
     .programme-modal-header h2 {
@@ -1350,58 +1290,63 @@
     }
 
     .programme-modal-body {
-        padding: 19px 17px 22px;
+        padding: 18px 15px 20px;
     }
 
     .programme-detail-info {
+        grid-template-columns: 1fr;
         gap: 8px;
     }
 
     .programme-info-item {
-        gap: 8px;
-        padding: 9px;
+        padding: 10px;
     }
 
-    .programme-info-item > i {
-        width: 29px;
-        height: 29px;
-        font-size: 13px;
+    .programme-modal-footer {
+        padding: 14px 15px 17px;
+        gap: 10px;
     }
 
-    .programme-info-item span {
-        font-size: 10px;
-    }
-
-    .programme-info-item h4 {
+    .modal-apply-btn,
+    .modal-close-btn {
+        padding: 10px 15px;
         font-size: 12px;
-    }
-
-    .programme-description {
-        font-size: 12px;
-    }
-
-    .programme-official-link {
-        padding: 10px 13px;
-        font-size: 11px;
     }
 }
 
-/* =====================================
-   REDUCED MOTION
-===================================== */
+@media (max-width: 380px) {
+    .programmes-hero h1 {
+        font-size: 34px;
+    }
+
+    .programme-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .programme-stat h3 {
+        font-size: 21px;
+    }
+
+    .programme-modal-footer {
+        flex-direction: column;
+    }
+
+    .modal-apply-btn,
+    .modal-close-btn {
+        width: 100%;
+    }
+}
 
 @media (prefers-reduced-motion: reduce) {
-
     .programme-card,
     .programme-stat,
     .why-skuc-card,
     .admission-step,
     .programme-card-image img,
-    .programmes-hero-gallery img {
-        transition: none;
-    }
-
+    .programmes-hero-gallery img,
     .programmes-hero-content {
-        animation: none;
+        animation: none !important;
+        transition: none !important;
     }
 }

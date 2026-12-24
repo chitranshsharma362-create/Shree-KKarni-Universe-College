@@ -281,3 +281,22 @@ document.addEventListener("keydown", function (e) {
     }
 
 });
+
+
+// Learning approach rotation 
+
+const learningSection = document.querySelector(".help-learning-section");
+const learningImage = document.querySelector(".help-learning-card:first-child > img");
+
+if (learningSection && learningImage) {
+    const learningObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                learningImage.classList.add("rotate-animation");
+                learningObserver.unobserve(learningSection);
+            }
+        });
+    }, { threshold: 0.3 });
+
+    learningObserver.observe(learningSection);
+}

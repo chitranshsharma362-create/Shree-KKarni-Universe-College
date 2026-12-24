@@ -99,8 +99,6 @@ a {
     position: relative;
 }
 
-/* LOGO */
-
 .brand {
     flex-shrink: 0;
 }
@@ -173,18 +171,18 @@ a {
     position: relative;
 }
 
-.nav-dropdown>.nav-link {
+.nav-dropdown > .nav-link {
     display: flex;
     align-items: center;
     gap: 5px;
 }
 
-.nav-dropdown>.nav-link i {
+.nav-dropdown > .nav-link i {
     font-size: 10px;
     transition: transform 0.3s ease;
 }
 
-/* DROPDOWN BOX */
+/* DROPDOWN */
 
 .dropdown-menu {
     position: absolute;
@@ -196,20 +194,15 @@ a {
     border-top: 3px solid var(--primary);
     border-radius: 0 0 9px 9px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
-
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-
     transform: translateY(12px);
     transition: opacity 0.3s ease,
         transform 0.3s ease,
         visibility 0.3s ease;
-
     z-index: 99999;
 }
-
-/* DROPDOWN ITEMS */
 
 .dropdown-menu li {
     width: 100%;
@@ -243,15 +236,13 @@ a {
         transform: translateY(0);
     }
 
-    .nav-dropdown:hover>.nav-link i,
-    .nav-dropdown.open>.nav-link i {
+    .nav-dropdown:hover > .nav-link i,
+    .nav-dropdown.open > .nav-link i {
         transform: rotate(180deg);
     }
 }
 
-/* =====================================
-   ENQUIRY BUTTON
-===================================== */
+/* ENQUIRY BUTTON */
 
 .enquiry-btn {
     display: inline-flex;
@@ -278,9 +269,7 @@ a {
     font-size: 16px;
 }
 
-/* =====================================
-   MOBILE MENU BUTTON
-===================================== */
+/* MOBILE MENU BUTTON */
 
 .menu-toggle {
     display: none;
@@ -307,10 +296,6 @@ a {
     transition: 0.3s;
 }
 
-/* =====================================
-   FOOTER
-===================================== */
-
 .main-footer {
     background: #250f72;
     color: #ffffff;
@@ -326,6 +311,10 @@ a {
     grid-template-columns: 1.4fr 1fr 1.2fr 1.5fr;
     gap: 45px;
     padding-bottom: 55px;
+}
+
+.footer-column {
+    min-width: 0;
 }
 
 .footer-column h4 {
@@ -346,16 +335,28 @@ a {
     border-radius: 5px;
 }
 
+/* FOOTER LOGO */
+
 .footer-logo {
-    margin-bottom: 18px;
+    width: 110px;
+    height: 110px;
+    padding: 12px;
+    margin-bottom: 22px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
 }
 
 .footer-logo img {
-    width: 95px;
-    height: auto;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
-    padding: 8px;
-    border-radius: 8px;
+    display: block;
 }
 
 .footer-about h3 {
@@ -388,7 +389,7 @@ a {
 }
 
 .footer-column ul li a:hover {
-    color: var(--primary);
+    color: #b51218;
     padding-left: 7px;
 }
 
@@ -396,6 +397,7 @@ a {
 
 .footer-social {
     display: flex;
+    flex-wrap: wrap;
     gap: 11px;
 }
 
@@ -437,6 +439,7 @@ a {
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
+    overflow-wrap: anywhere;
 }
 
 .contact-item a {
@@ -464,10 +467,12 @@ a {
 .footer-bottom p {
     color: #9daabd;
     font-size: 13px;
+    line-height: 1.7;
 }
 
 .footer-bottom div {
     display: flex;
+    flex-wrap: wrap;
     gap: 22px;
 }
 
@@ -479,10 +484,6 @@ a {
 .footer-bottom a:hover {
     color: #ffffff;
 }
-
-/* =====================================
-   ENQUIRY MODAL
-===================================== */
 
 .enquiry-modal {
     position: fixed;
@@ -629,6 +630,8 @@ a {
    RESPONSIVE DESIGN
 ===================================== */
 
+/* LAPTOP AND SMALL DESKTOP */
+
 @media (max-width: 1250px) {
 
     .nav-wrap {
@@ -651,6 +654,10 @@ a {
 
     .enquiry-btn {
         padding: 12px;
+    }
+
+    .footer-container {
+        gap: 30px;
     }
 }
 
@@ -691,18 +698,16 @@ a {
         gap: 5px;
         background: var(--white);
         box-shadow: 0 15px 25px rgba(0, 0, 0, 0.12);
-
         opacity: 0;
         visibility: hidden;
         pointer-events: none;
         transform: translateY(-10px);
         transition: 0.3s;
-
         max-height: calc(100vh - 85px);
         overflow-y: auto;
     }
 
-    .menu-toggle:checked~.main-nav {
+    .menu-toggle:checked ~ .main-nav {
         opacity: 1;
         visibility: visible;
         pointer-events: auto;
@@ -731,7 +736,7 @@ a {
         width: 100%;
     }
 
-    .nav-dropdown>.nav-link {
+    .nav-dropdown > .nav-link {
         width: 100%;
         justify-content: space-between;
     }
@@ -746,7 +751,6 @@ a {
         border-radius: 0;
         box-shadow: none;
         padding: 0;
-
         display: none;
         opacity: 1;
         visibility: visible;
@@ -778,23 +782,23 @@ a {
 
     /* HAMBURGER ANIMATION */
 
-    .menu-toggle:checked+.menu-button span:nth-child(1) {
+    .menu-toggle:checked + .menu-button span:nth-child(1) {
         transform: translateY(8.5px) rotate(45deg);
     }
 
-    .menu-toggle:checked+.menu-button span:nth-child(2) {
+    .menu-toggle:checked + .menu-button span:nth-child(2) {
         opacity: 0;
     }
 
-    .menu-toggle:checked+.menu-button span:nth-child(3) {
+    .menu-toggle:checked + .menu-button span:nth-child(3) {
         transform: translateY(-8.5px) rotate(-45deg);
     }
 
     /* FOOTER */
 
     .footer-container {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 40px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 30px;
     }
 }
 
@@ -831,32 +835,62 @@ a {
         width: 160px;
         height: 55px;
     }
+
+    .main-footer {
+        padding: 60px 5% 0;
+    }
+
+    .footer-container {
+        gap: 35px 25px;
+    }
+
+    .footer-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .footer-bottom {
+        margin-top: 25px;
+    }
 }
 
-/* SMALL MOBILE */
+/* MOBILE */
 
 @media (max-width: 650px) {
 
     .main-footer {
-        padding: 55px 6% 0;
+        padding: 50px 6% 0;
     }
 
     .footer-container {
         grid-template-columns: 1fr;
-        gap: 35px;
+        gap: 32px;
+        padding-bottom: 35px;
+    }
+
+    .footer-column h4 {
+        margin-bottom: 20px;
+    }
+
+    .footer-logo {
+        width: 95px;
+        height: 95px;
+        margin-bottom: 18px;
     }
 
     .footer-bottom {
         flex-direction: column;
         align-items: flex-start;
+        gap: 12px;
+        padding: 20px 0;
     }
 
     .footer-bottom div {
-        flex-wrap: wrap;
+        gap: 12px 20px;
     }
 }
 
-/* MOBILE */
+/* SMALL MOBILE */
 
 @media (max-width: 600px) {
 
@@ -901,7 +935,25 @@ a {
     .full-width {
         grid-column: auto;
     }
+
+    .enquiry-modal {
+        padding: 12px;
+    }
+
+    .enquiry-box {
+        max-height: 92vh;
+    }
+
+    .footer-about h3 {
+        font-size: 19px;
+    }
+
+    .footer-column h4 {
+        font-size: 18px;
+    }
 }
+
+/* EXTRA SMALL MOBILE */
 
 @media (max-width: 400px) {
 
@@ -911,5 +963,14 @@ a {
 
     .top-contact a {
         font-size: 10px;
+    }
+
+    .top-links {
+        gap: 8px 10px;
+    }
+
+    .footer-bottom p,
+    .footer-bottom a {
+        font-size: 12px;
     }
 }
